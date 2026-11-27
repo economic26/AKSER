@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AKSER — Një platformë. Mundësi pa kufi.</title>
+    <title>ZejaFill — Një platformë. Mundësi pa kufi.</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
@@ -395,6 +395,23 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 @media(max-width:600px){header .max-w-7xl{padding-left:13px;padding-right:13px}.akser-mark{width:38px;height:38px}.akser-brand strong{font-size:20px}.akser-brand small{display:none}.akser-hero,.akser-hero-inner{min-height:550px}.akser-hero-photo{inset:0;background-position:58% center;opacity:.4}.akser-hero-shade{background:linear-gradient(90deg,rgba(8,20,36,.96),rgba(8,20,36,.7)),linear-gradient(0deg,rgba(8,20,36,.3),transparent)}.akser-hero-inner{padding:76px 22px 110px;align-items:center}.akser-hero h1{font-size:clamp(39px,11vw,54px)!important}.akser-hero-copy>p{font-size:19px}.akser-outline-btn{width:100%}.akser-primary-btn{width:100%}.akser-category-wrap{padding:0 13px;margin-top:-58px}.akser-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.akser-category-card{min-height:130px;border-radius:18px}.akser-category-card:last-child{grid-column:1/-1}.akser-category-card strong{font-size:15px}.akser-category-card small{font-size:10px}.akser-trust-line{font-size:10px}}
 </style>
 
+
+<style id="zejafill-single-line-navigation">
+    @media (min-width: 1024px) {
+        header .max-w-7xl { max-width: none; width: 100%; }
+        header .flex.items-center.justify-between { flex-wrap: nowrap; }
+        header .akser-brand { flex: 0 0 auto; }
+        header .akser-brand small { display: none !important; }
+        header .akser-mark { width: 36px; height: 36px; }
+        header nav { flex: 1 1 auto; justify-content: center; gap: 0 !important; min-width: 0; }
+        header nav .nav-link {
+            flex: 0 0 auto; white-space: nowrap; padding-left: .45rem !important;
+            padding-right: .45rem !important; font-size: 12px !important; gap: .25rem !important;
+        }
+        header .nav-cta { flex: 0 0 auto; white-space: nowrap; padding-left: .7rem !important; padding-right: .7rem !important; }
+        header .nav-cta span { white-space: nowrap; }
+    }
+</style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-burgundy-600 selection:text-white">
 
@@ -403,33 +420,33 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <!-- Logo -->
-                <button onclick="navigateTo('home')" class="akser-brand flex items-center gap-3 text-left group focus:outline-none" aria-label="AKSER Home">
+                <button onclick="navigateTo('home')" class="akser-brand flex items-center gap-3 text-left group focus:outline-none" aria-label="Kryefaqja e ZejaFill">
                     <span class="akser-mark" aria-hidden="true"><svg viewBox="0 0 100 100" role="img" focusable="false"><path d="M8 82 49 13 49 88 92 88"/><path d="M23 61 89 55"/><path d="M49 13h42"/><path d="M51 15c20 1 30 13 30 24 0 10-8 17-30 17"/><path d="m50 61 29 27"/></svg></span>
-                    <span class="flex flex-col"><strong class="text-2xl sm:text-[27px] font-extrabold tracking-[.08em] text-white">AKSER<span class="text-[#D4B996]">.</span></strong><small class="hidden sm:block text-[9px] uppercase tracking-[.22em] text-white/60">Mëso · Krijo · Puno · Zhvillohu</small></span>
+                    <span class="flex flex-col"><strong class="text-2xl sm:text-[27px] font-extrabold tracking-[.08em] text-white">ZejaFill<span class="text-[#D4B996]">.</span></strong><small class="hidden sm:block text-[9px] uppercase tracking-[.22em] text-white/60">Mëso · Krijo · Puno · Zhvillohu</small></span>
                 </button>
 
                 <!-- Navigimi Desktop -->
                 <nav class="hidden lg:flex items-center gap-1" aria-label="Navigimi kryesor">
                     <button data-nav="home" onclick="navigateTo('home')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all">
-                        Home
+                        Kryefaqja
                     </button>
                     <button data-nav="pro" onclick="navigateTo('pro')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all flex items-center gap-1.5">
                         <span>🛠️</span> Aftësi Pro
                     </button>
                     <button data-nav="young" onclick="navigateTo('young')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all flex items-center gap-1.5">
-                        <span>⚡</span> Aftësi Young
+                        <span>⚡</span> Aftësi për të Rinjtë
                     </button>
                     <button data-nav="academy" onclick="navigateTo('academy')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all flex items-center gap-1.5">
-                        <span>🎓</span> Aftësi Academy
+                        <span>🎓</span> Aftësi Akademi
                     </button>
                     <button data-nav="rent" onclick="navigateTo('rent')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all flex items-center gap-1.5">
-                        <span>🔑</span> Aftësi Rent
+                        <span>🔑</span> Aftësi me Qira
                     </button>
                     <button data-nav="bio" onclick="navigateTo('bio')" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold text-warmbrown-muted hover:text-navydeep hover:bg-stonecanvas transition-all flex items-center gap-1.5">
-                        <span>🌿</span> Bio
+                        <span>🌿</span> Organike
                     </button>
                 </nav>
-                <!-- Theme and language controls removed: AKSER uses Albanian dark mode only. -->
+                <!-- Theme and language controls removed: ZejaFill uses Albanian dark mode only. -->
                 <!-- Butoni Regjistrohu / Paneli & Hamburger Mobile -->
                 <div class="flex items-center gap-2.5">
                     <button data-nav="dashboard" onclick="navigateTo('dashboard')" class="nav-cta px-4 py-2.5 rounded-xl bg-burgundy-600 hover:bg-burgundy-700 text-white text-xs sm:text-sm font-semibold shadow-sm hover:shadow transition-all flex items-center gap-1.5">
@@ -447,7 +464,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         <!-- Drawer / Menyja Mobile -->
         <div id="mobile-drawer" class="hidden lg:hidden bg-stonesurface border-t border-stoneborder px-4 py-4 space-y-1.5 shadow-lg">
             <button data-nav="home" onclick="navigateTo('home')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
-                <span>🏠 Home</span>
+                <span>🏠 Kryefaqja</span>
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
             <button data-nav="pro" onclick="navigateTo('pro')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
@@ -455,20 +472,20 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
             <button data-nav="young" onclick="navigateTo('young')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
-                <span>⚡ Aftësi Young (Punë Fleksibël)</span>
+                <span>⚡ Aftësi për të Rinjtë (Punë Fleksibël)</span>
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
             <button data-nav="academy" onclick="navigateTo('academy')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
-                <span>🎓 Aftësi Academy (Shkolla & Praktika)</span>
+                <span>🎓 Aftësi Akademi (Shkolla & Praktika)</span>
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
             <button data-nav="rent" onclick="navigateTo('rent')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
-                <span>🔑 Aftësi Rent (Qira Veglash & Ambientesh)</span>
+                <span>🔑 Aftësi me Qira (Qira Veglash & Ambientesh)</span>
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
 
             <button data-nav="bio" onclick="navigateTo('bio')" class="nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-navydeep hover:bg-stonecanvas flex items-center justify-between">
-                <span>🌿 Bio — Produkte organike nga fermerët</span>
+                <span>🌿 Organike — Produkte organike nga fermerët</span>
                 <i data-lucide="chevron-right" class="w-4 h-4 text-warmbrown-muted"></i>
             </button>
             <div class="pt-2 border-t border-stoneborder">
@@ -487,19 +504,19 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         <!-- FAQJA 1: HOME                              -->
         <!-- ========================================================= -->
         <section id="view-home" class="page-view view-enter">
-            <!-- AKSER premium hero -->
-            <section class="akser-hero" aria-label="AKSER - mundësi për të gjithë">
+            <!-- ZejaFill premium hero -->
+            <section class="akser-hero" aria-label="ZejaFill — mundësi për të gjithë">
                 <div class="akser-hero-photo" aria-hidden="true"></div>
                 <div class="akser-hero-shade" aria-hidden="true"></div>
                 <div class="akser-hero-watermark" aria-hidden="true">A</div>
                 <div class="akser-hero-inner">
                     <div class="akser-hero-copy">
                         <div class="akser-eyebrow"><span></span> NJË EKOSISTEM. SHUMË MUNDËSI.</div>
-                        <h1>Your potential,<br>your <em>opportunities.</em></h1>
+                        <h1>Potenciali yt,<br>mundësitë <em>e tua.</em></h1>
                         <p>Mëso. Krijo. Puno. Zhvillohu.</p>
                         <div class="akser-hero-actions">
-                            <button onclick="navigateTo('pro')" class="akser-primary-btn">Eksploro AKSER <i data-lucide="arrow-right"></i></button>
-                            <button onclick="navigateTo('dashboard')" class="akser-outline-btn">Bëhu pjesë e AKSER</button>
+                            <button onclick="navigateTo('pro')" class="akser-primary-btn">Eksploro ZejaFill <i data-lucide="arrow-right"></i></button>
+                            <button onclick="navigateTo('dashboard')" class="akser-outline-btn">Bëhu pjesë e ZejaFill</button>
                         </div>
                         <div class="akser-trust-line"><i data-lucide="sparkles"></i> Një vend për të mësuar, krijuar dhe ecur përpara</div>
                     </div>
@@ -511,7 +528,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                     <button onclick="navigateTo('young')" class="akser-category-card"><span class="akser-category-icon"><i data-lucide="users"></i></span><strong>Rinia</strong><small>Mundësi për të rinjtë</small></button>
                     <button onclick="navigateTo('academy')" class="akser-category-card"><span class="akser-category-icon"><i data-lucide="graduation-cap"></i></span><strong>Akademi</strong><small>Kurse dhe trajnime</small></button>
                     <button onclick="navigateTo('rent')" class="akser-category-card"><span class="akser-category-icon"><i data-lucide="house"></i></span><strong>Qira</strong><small>Hapësira dhe pajisje</small></button>
-                    <button onclick="navigateTo('bio')" class="akser-category-card"><span class="akser-category-icon"><i data-lucide="sprout"></i></span><strong>Bio</strong><small>Aftësi praktike</small></button>
+                    <button onclick="navigateTo('bio')" class="akser-category-card"><span class="akser-category-icon"><i data-lucide="sprout"></i></span><strong>Organike</strong><small>Aftësi praktike</small></button>
                 </div>
             </div>
 
@@ -534,7 +551,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                                 <div>
                                     <h3 class="font-bold text-navydeep text-sm sm:text-base">Zgjidhja e integruar "aftësi."</h3>
                                     <p class="text-xs sm:text-sm text-warmbrown-muted mt-1 leading-relaxed">
-                                        Një mjedis i vetëm me rezervime të qarta, angazhime disaorëshe, punime të mbikëqyrura nga shkollat dhe qira të përballueshme mjetesh me mbrojtje pagese Escrow.
+                                        Një mjedis i vetëm me rezervime të qarta, angazhime disaorëshe, punime të mbikëqyrura nga shkollat dhe qira të përballueshme mjetesh me mbrojtje pagese mbajtje e sigurt e pagesës.
                                     </p>
                                 </div>
                             </div>
@@ -594,74 +611,74 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             </div>
                         </button>
 
-                        <!-- Shtylla 2: Aftësi Young -->
+                        <!-- Shtylla 2: Aftësi për të Rinjtë -->
                         <button onclick="navigateTo('young')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-navydeep shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl">⚡</span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 02</span>
                                 </div>
-                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI YOUNG</h3>
+                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI PËR TË RINJTË</h3>
                                 <p class="text-sm text-warmbrown-muted leading-relaxed mb-4">
-                                    Punësim part-time sipas talenteve dhe kohës së lirë: Content & Media, modeling dhe promovim, muzikë, art & dizajn, sport, kujdes për kafshët, babysitting, evente & parkim, plus funksioni <strong>"Jam i lirë sot"</strong>.
+                                    Punësim me kohë të pjesshme sipas talenteve dhe kohës së lirë: Krijim përmbajtjeje dhe media, modelim dhe promovim, muzikë, art dhe dizajn, sport, kujdes për kafshët, kujdes për fëmijë, organizim eventesh dhe parkim, plus funksioni <strong>"Jam i lirë sot"</strong>.
                                 </p>
                             </div>
                             <div class="pt-4 border-t border-stoneborder flex items-center justify-between text-sm font-bold text-navydeep">
-                                <span>Hap faqen Aftësi Young</span>
+                                <span>Hap faqen Aftësi për të Rinjtë</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
                             </div>
                         </button>
 
-                        <!-- Shtylla 3: Aftësi Academy -->
+                        <!-- Shtylla 3: Aftësi Akademi -->
                         <button onclick="navigateTo('academy')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-burgundy-600 shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-100 flex items-center justify-center text-2xl">🎓</span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-burgundy-700 bg-burgundy-50 border border-burgundy-100 px-3 py-1 rounded-full">Shtylla 03</span>
                                 </div>
-                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI ACADEMY</h3>
+                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI AKADEMI</h3>
                                 <p class="text-sm text-warmbrown-muted leading-relaxed mb-4">
                                     Shkollat profesionale dhe artizanale promovojnë programet, punimet dhe produktet e nxënësve, verifikojnë kompetencat, organizojnë praktika, mentorim dhe porosi të mbikëqyrura.
                                 </p>
                             </div>
                             <div class="pt-4 border-t border-stoneborder flex items-center justify-between text-sm font-bold text-burgundy-600">
-                                <span>Hap faqen Aftësi Academy</span>
+                                <span>Hap faqen Aftësi Akademi</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
                             </div>
                         </button>
 
-                        <!-- Shtylla 4: Aftësi Rent -->
+                        <!-- Shtylla 4: Aftësi me Qira -->
                         <button onclick="navigateTo('rent')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-navydeep shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl">🔑</span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 04</span>
                                 </div>
-                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI RENT</h3>
+                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI ME QIRA</h3>
                                 <p class="text-sm text-warmbrown-muted leading-relaxed mb-4">
                                     Marrje me qira e veglave, pajisjeve dhe ambienteve të punës nga profesionistë, biznese ose shkolla të autorizuara, për të reduktuar kapitalin fillestar.
                                 </p>
                             </div>
                             <div class="pt-4 border-t border-stoneborder flex items-center justify-between text-sm font-bold text-navydeep">
-                                <span>Hap faqen Aftësi Rent</span>
+                                <span>Hap faqen Aftësi me Qira</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
                             </div>
                         </button>
 
-                        <!-- Shtylla 5: Bio -->
+                        <!-- Shtylla 5: Organike -->
                         <button onclick="navigateTo('bio')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-burgundy-600 shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="w-12 h-12 rounded-2xl bg-burgundy-700 text-stonesurface flex items-center justify-center text-2xl">🌿</span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 05</span>
                                 </div>
-                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">BIO</h3>
+                                <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">PRODUKTE ORGANIKE</h3>
                                 <p class="text-sm text-warmbrown-muted leading-relaxed mb-4">
                                     Produkte të freskëta dhe organike, të kultivuara nga fermerë dhe prodhues vendas.
                                 </p>
                             </div>
                             <div class="pt-4 border-t border-stoneborder flex items-center justify-between text-sm font-bold text-burgundy-600">
-                                <span>Shfleto produktet Bio</span>
+                                <span>Shfleto produktet Organike</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
                             </div>
                         </button>
@@ -680,7 +697,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                     <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
                         <span class="text-xs font-bold uppercase tracking-wider text-navydeep">Për Profesionistët</span>
                         <h3 class="text-lg font-bold text-navydeep mt-1.5 mb-2">Më shumë porosi & të ardhura shtesë nga qiraja</h3>
-                        <p class="text-sm text-warmbrown-muted leading-relaxed">Menaxhoni oraret, prezantoni punimet "Para & Pas" dhe jepni me qira vegla ose hapësira pune kur nuk i përdorni.</p>
+                        <p class="text-sm text-warmbrown-muted leading-relaxed">Menaxhoni oraret, prezantoni punimet "Para dhe pas" dhe jepni me qira vegla ose hapësira pune kur nuk i përdorni.</p>
                     </div>
                     <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
                         <span class="text-xs font-bold uppercase tracking-wider text-burgundy-700">Për Të Rinjtë & Nxënësit</span>
@@ -718,7 +735,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             </div>
                             <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Profesionistë dhe artizanë të verifikuar</h1>
                             <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-2xl">
-                                Rezervo shërbime nga elektricistë, hidraulikë, mekanikë, marangozë, bojaxhinj, rrobaqepës, kopshtarë, teknikë dhe artizanë me pagesë të mbrojtur Escrow.
+                                Rezervo shërbime nga elektricistë, hidraulikë, mekanikë, marangozë, bojaxhinj, rrobaqepës, kopshtarë, teknikë dhe artizanë me pagesë të mbrojtur mbajtje e sigurt e pagesës.
                             </p>
                         </div>
                         <button onclick="navigateTo('dashboard')" class="self-start md:self-auto px-5 py-2.5 rounded-xl bg-burgundy-50 hover:bg-burgundy-100 text-burgundy-700 border border-burgundy-100 text-xs sm:text-sm font-bold transition-colors">
@@ -845,9 +862,9 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             <!-- Lista e Profesionistëve -->
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
                 <div class="flex items-center justify-between mb-6">
-                    <h2 id="pro-results-count" class="text-lg sm:text-xl font-bold text-navydeep">Duke ngarkuar...</h2>
+                    <h2 id="pro-results-count" class="text-lg sm:text-xl font-bold text-navydeep">Po ngarkohet…</h2>
                     <span class="text-xs font-semibold text-navydeep bg-stonesurface px-3 py-1 rounded-full border border-stoneborder">
-                        🔒 Pagesë e mbrojtur Escrow
+                        🔒 Pagesë e mbrojtur mbajtje e sigurt e pagesës
                     </span>
                 </div>
                 <div id="pro-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
@@ -855,7 +872,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         </section>
 
         <!-- ========================================================= -->
-        <!-- FAQJA 3: AFTËSI YOUNG                                     -->
+        <!-- FAQJA 3: AFTËSI PËR TË RINJTË                                     -->
         <!-- ========================================================= -->
         <section id="view-young" class="page-view view-enter hidden">
             <div class="bg-stonesurface border-b border-stoneborder py-10 sm:py-14">
@@ -864,11 +881,11 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <div>
                             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-100 text-burgundy-700 text-xs font-bold mb-3">
                                 <span>⚡</span>
-                                <span>AFTËSI YOUNG • PUNË FLEKSIBËL & TALENTE</span>
+                                <span>AFTËSI PËR TË RINJTË • PUNË FLEKSIBËL & TALENTE</span>
                             </div>
                             <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Energjia dhe talenti i të rinjve</h1>
                             <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-2xl">
-                                Punësim part-time në Content & Media, modeling & promovim, muzikë, art & dizajn, sport, kujdes për kafshët, babysitting, asistencë në evente & parkim.
+                                Punësim me kohë të pjesshme në Krijim përmbajtjeje dhe media, modelim & promovim, muzikë, art dhe dizajn, sport, kujdes për kafshët, kujdes për fëmijë, asistencë në organizim eventesh dhe parkim.
                             </p>
                         </div>
 
@@ -882,20 +899,20 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         </button>
                     </div>
 
-                    <!-- Filtrat e Aftësi Young -->
+                    <!-- Filtrat e Aftësi për të Rinjtë -->
                     <div class="mt-8 p-4 sm:p-5 rounded-2xl bg-stonecanvas border border-stoneborder grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                         <div>
                             <label class="block text-[11px] font-bold uppercase tracking-wider text-warmbrown-muted mb-1.5">Kategoria e Talentit</label>
                             <select id="young-filter-cat" onchange="renderYoungPage()" class="w-full px-3.5 py-2.5 rounded-xl bg-stonesurface border border-stoneborder text-sm font-semibold text-navydeep focus:outline-none focus:border-burgundy-600">
                                 <option value="all">Të gjitha kategoritë</option>
-                                <option value="Content & Media">Content & Media</option>
-                                <option value="Modeling & Promovim">Modeling & Promovim</option>
+                                <option value="Krijim përmbajtjeje dhe media">Krijim përmbajtjeje dhe media</option>
+                                <option value="Modelim & Promovim">Modelim & Promovim</option>
                                 <option value="Muzikë">Muzikë</option>
-                                <option value="Art & Dizajn">Art & Dizajn</option>
+                                <option value="Art dhe dizajn">Art dhe dizajn</option>
                                 <option value="Sport">Sport</option>
                                 <option value="Kujdes për kafshët">Kujdes për kafshët</option>
-                                <option value="Babysitting">Babysitting</option>
-                                <option value="Evente & Parkim">Evente & Parkim</option>
+                                <option value="Kujdes për fëmijë">Kujdes për fëmijë</option>
+                                <option value="Evente dhe parkim">Evente dhe parkim</option>
                             </select>
                         </div>
 
@@ -982,7 +999,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             <!-- Lista e Talenteve -->
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
                 <div class="flex items-center justify-between mb-6">
-                    <h2 id="young-results-count" class="text-lg sm:text-xl font-bold text-navydeep">Duke ngarkuar...</h2>
+                    <h2 id="young-results-count" class="text-lg sm:text-xl font-bold text-navydeep">Po ngarkohet…</h2>
                     <span class="text-xs font-semibold text-warmbrown-muted">Angazhime fleksibël me orë ose projekt</span>
                 </div>
                 <div id="young-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
@@ -990,14 +1007,14 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         </section>
 
         <!-- ========================================================= -->
-        <!-- FAQJA 4: AFTËSI ACADEMY                                   -->
+        <!-- FAQJA 4: AFTËSI AKADEMI                                   -->
         <!-- ========================================================= -->
         <section id="view-academy" class="page-view view-enter hidden">
             <div class="bg-stonesurface border-b border-stoneborder py-10 sm:py-14">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-100 text-burgundy-700 text-xs font-bold mb-3">
                         <span>🎓</span>
-                        <span>AFTËSI ACADEMY • SHKOLLA PROFESIONALE & ARTIZANALE</span>
+                        <span>AFTËSI AKADEMI • SHKOLLA PROFESIONALE & ARTIZANALE</span>
                     </div>
                     <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Ura lidhëse mes shkollës dhe tregut të punës</h1>
                     <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-3xl">
@@ -1044,21 +1061,21 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         </section>
 
         <!-- ========================================================= -->
-        <!-- FAQJA 5: AFTËSI RENT                                      -->
+        <!-- FAQJA 5: AFTËSI ME QIRA                                      -->
         <!-- ========================================================= -->
         <section id="view-rent" class="page-view view-enter hidden">
             <div class="bg-stonesurface border-b border-stoneborder py-10 sm:py-14">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-100 text-burgundy-700 text-xs font-bold mb-3">
                         <span>🔑</span>
-                        <span>AFTËSI RENT • MJETE & AMBIENTE ME QIRA</span>
+                        <span>AFTËSI ME QIRA • MJETE & AMBIENTE ME QIRA</span>
                     </div>
                     <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Vegla, pajisje dhe ambiente pune me qira</h1>
                     <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-2xl">
                         Merr me qira nga profesionistë, biznese ose shkolla të autorizuara për të reduktuar kapitalin fillestar dhe për të punuar me pajisje të certifikuara.
                     </p>
 
-                    <!-- Filtrat e Aftësi Rent -->
+                    <!-- Filtrat e Aftësi me Qira -->
                     <div class="mt-8 p-4 sm:p-5 rounded-2xl bg-stonecanvas border border-stoneborder grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                         <div>
                             <label class="block text-[11px] font-bold uppercase tracking-wider text-warmbrown-muted mb-1.5">Lloji i Asetit</label>
@@ -1096,22 +1113,22 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             </div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-                <div id="rent-results-count" class="text-lg sm:text-xl font-bold text-navydeep mb-6">Duke ngarkuar...</div>
+                <div id="rent-results-count" class="text-lg sm:text-xl font-bold text-navydeep mb-6">Po ngarkohet…</div>
                 <div id="rent-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
             </div>
         </section>
 
 
         <!-- ========================================================= -->
-        <!-- FAQJA BIO: PRODUKTE ORGANIKE NGA PRODHUES VENDAS           -->
+        <!-- FAQJA PRODUKTE ORGANIKE: PRODUKTE ORGANIKE NGA PRODHUES VENDAS           -->
         <!-- ========================================================= -->
         <section id="view-bio" class="page-view view-enter hidden">
             <div class="bg-stonesurface border-b border-stoneborder py-10 sm:py-14">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-100 text-burgundy-700 text-xs font-bold mb-3">
-                        <span>🌿</span><span>AKSER BIO • NGA TOKA TEK TRY E JUAJ</span>
+                        <span>🌿</span><span>ZejaFill Organike • Nga toka në tryezën tënde</span>
                     </div>
-                    <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Bio — produkte vendase, direkt nga prodhuesit</h1>
+                    <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Organike — produkte vendase, direkt nga prodhuesit</h1>
                     <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-3xl">
                         Zbulo fruta, perime dhe produkte të tjera të kultivuara nga fermerë dhe familje prodhuese. Bli drejtpërdrejt nga njerëzit që i rrisin dhe i përgatisin.
                     </p>
@@ -1207,19 +1224,19 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 <div id="bio-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"><article class="bio-product-card rounded-3xl border p-5" data-category="Vaj ulliri" data-city="Vlorë" data-search="vaj ulliri prodhues">
   <div class="h-36 rounded-2xl flex items-center justify-center text-6xl bg-emerald-950/40">🫒</div>
   <div class="flex items-center justify-between mt-4"><span class="bio-chip">Vaj ulliri</span><span class="text-xs text-slate-400">Shembull</span></div>
-  <h3 class="text-xl font-bold mt-3">Vaj ulliri Bio</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Vlorë</p>
+  <h3 class="text-xl font-bold mt-3">Vaj ulliri Organike</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Vlorë</p>
   <div class="flex items-center justify-between mt-4"><strong class="text-lg">Kontakto prodhuesin</strong><span class="text-xs text-emerald-300">Me porosi</span></div>
 </article>
-<article class="bio-product-card rounded-3xl border p-5" data-category="Djath Bio" data-city="Shkodër" data-search="djath bio djathë qumësht">
+<article class="bio-product-card rounded-3xl border p-5" data-category="Djath Organike" data-city="Shkodër" data-search="djath bio djathë qumësht">
   <div class="h-36 rounded-2xl flex items-center justify-center text-6xl bg-yellow-950/30">🧀</div>
-  <div class="flex items-center justify-between mt-4"><span class="bio-chip">Djath Bio</span><span class="text-xs text-slate-400">Shembull</span></div>
-  <h3 class="text-xl font-bold mt-3">Djath Bio</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Shkodër</p>
+  <div class="flex items-center justify-between mt-4"><span class="bio-chip">Djath Organike</span><span class="text-xs text-slate-400">Shembull</span></div>
+  <h3 class="text-xl font-bold mt-3">Djath Organike</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Shkodër</p>
   <div class="flex items-center justify-between mt-4"><strong class="text-lg">Kontakto prodhuesin</strong><span class="text-xs text-emerald-300">Sipas disponueshmërisë</span></div>
 </article>
-<article class="bio-product-card rounded-3xl border p-5" data-category="Gjalp Bio" data-city="Lezhë" data-search="gjalp bio gjalpë">
+<article class="bio-product-card rounded-3xl border p-5" data-category="Gjalp Organike" data-city="Lezhë" data-search="gjalp bio gjalpë">
   <div class="h-36 rounded-2xl flex items-center justify-center text-6xl bg-amber-950/30">🧈</div>
-  <div class="flex items-center justify-between mt-4"><span class="bio-chip">Gjalp Bio</span><span class="text-xs text-slate-400">Shembull</span></div>
-  <h3 class="text-xl font-bold mt-3">Gjalp Bio</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Lezhë</p>
+  <div class="flex items-center justify-between mt-4"><span class="bio-chip">Gjalp Organike</span><span class="text-xs text-slate-400">Shembull</span></div>
+  <h3 class="text-xl font-bold mt-3">Gjalp Organike</h3><p class="text-sm text-slate-400 mt-1">Prodhues: Familje fermere • Lezhë</p>
   <div class="flex items-center justify-between mt-4"><strong class="text-lg">Kontakto prodhuesin</strong><span class="text-xs text-emerald-300">Me porosi</span></div>
 </article>
 <article class="bio-product-card rounded-3xl border p-5" data-category="Raki" data-city="Berat" data-search="raki rrush prodhues">
@@ -1244,8 +1261,8 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 </div>
                 <p id="bio-empty" class="hidden text-center text-slate-400 py-10">Nuk u gjetën produkte me këto filtra.</p>
                 <div class="mt-8 rounded-2xl border border-emerald-900/60 bg-emerald-950/20 p-5">
-                    <h3 class="font-bold text-emerald-200">Je fermer ose prodhues Bio?</h3>
-                    <p class="text-sm text-slate-300 mt-1">Në AKSER Bio mund të prezantosh prodhimet e tua, të vendosësh çmimin, njësinë, qytetin dhe disponueshmërinë. Përpara se produktet të reklamohen si organike të certifikuara, statusi i tyre duhet të verifikohet.</p>
+                    <h3 class="font-bold text-emerald-200">Je fermer ose prodhues Organike?</h3>
+                    <p class="text-sm text-slate-300 mt-1">Në ZejaFill Organike mund të prezantosh prodhimet e tua, të vendosësh çmimin, njësinë, qytetin dhe disponueshmërinë. Përpara se produktet të reklamohen si organike të certifikuara, statusi i tyre duhet të verifikohet.</p>
                     <button onclick="navigateTo('dashboard')" class="mt-4 px-5 py-3 rounded-xl font-bold text-white bg-burgundy-700 hover:bg-burgundy-600">Regjistrohu si prodhues</button>
                 </div>
             </div>
@@ -1262,7 +1279,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <div>
                             <span class="text-xs font-bold uppercase tracking-widest text-burgundy-600">Regjistrim & Panel Interaktiv</span>
                             <h1 class="text-3xl sm:text-4xl font-extrabold text-navydeep mt-1">Menaxho rolin dhe profilin tënd</h1>
-                            <p class="text-sm text-warmbrown-muted mt-1.5">Kalo mes modalitetit <strong>Klient / Blerës</strong> dhe <strong>Ofrues Shërbimi / Qiradhënës</strong> ose krijo një llogari të re.</p>
+                            <p class="text-sm text-warmbrown-muted mt-1.5">Ndërro modalitetin <strong>Klient / Blerës</strong> dhe <strong>Ofrues Shërbimi / Qiradhënës</strong> ose krijo një llogari të re.</p>
                         </div>
 
                         <div class="inline-flex bg-stonecanvas p-1.5 rounded-2xl border border-stoneborder self-start">
@@ -1276,11 +1293,11 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                     </div>
                 </div>
 
-                <!-- Layout dy-kolonësh: Formular Regjistrimi Adaptiv + Panel Kontrolli Live -->
+                <!-- Layout dy-kolonësh: Formular regjistrimi i përshtatur + Panel Kontrolli Live -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                    <!-- Kolona 1: Formular Regjistrimi Adaptiv (7 cols) -->
+                    <!-- Kolona 1: Formular regjistrimi i përshtatur (7 cols) -->
                     <div class="lg:col-span-7 bg-stonesurface rounded-3xl p-6 sm:p-8 border border-stoneborder shadow-card">
-                        <h2 class="text-xl sm:text-2xl font-extrabold text-navydeep mb-2">Formular Regjistrimi Adaptiv</h2>
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-navydeep mb-2">Formular regjistrimi i përshtatur</h2>
                         <p class="text-xs sm:text-sm text-warmbrown-muted mb-6">Zgjidh llojin e profilit për të përshtatur fushat e regjistrimit:</p>
 
                         <!-- Përzgjedhësi i Llojit të Profilit -->
@@ -1291,11 +1308,11 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             </button>
                             <button type="button" data-profile="pro" onclick="selectRegistrationProfile('pro')" class="reg-profile-btn p-3 rounded-2xl border border-stoneborder bg-stonecanvas hover:bg-stonesurface text-left transition-all">
                                 <div class="text-lg mb-1">🛠️</div>
-                                <div class="text-xs font-bold text-navydeep">Profesionist Pro</div>
+                                <div class="text-xs font-bold text-navydeep">Profesionist</div>
                             </button>
                             <button type="button" data-profile="young" onclick="selectRegistrationProfile('young')" class="reg-profile-btn p-3 rounded-2xl border border-stoneborder bg-stonecanvas hover:bg-stonesurface text-left transition-all">
                                 <div class="text-lg mb-1">⚡</div>
-                                <div class="text-xs font-bold text-navydeep">Talent Young</div>
+                                <div class="text-xs font-bold text-navydeep">Talent i ri</div>
                             </button>
                             <button type="button" data-profile="school" onclick="selectRegistrationProfile('school')" class="reg-profile-btn p-3 rounded-2xl border border-stoneborder bg-stonecanvas hover:bg-stonesurface text-left transition-all">
                                 <div class="text-lg mb-1">🎓</div>
@@ -1333,7 +1350,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                                     <input type="tel" required placeholder="+355 69 000 000" class="w-full px-4 py-2.5 rounded-xl bg-stonecanvas border border-stoneborder text-sm text-navydeep focus:outline-none focus:border-burgundy-600">
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-bold text-navydeep mb-1.5">Email</label>
+                                    <label class="block text-xs font-bold text-navydeep mb-1.5">Posta elektronike</label>
                                     <input type="email" required placeholder="kontakt@shembull.al" class="w-full px-4 py-2.5 rounded-xl bg-stonecanvas border border-stoneborder text-sm text-navydeep focus:outline-none focus:border-burgundy-600">
                                 </div>
                             </div>
@@ -1351,7 +1368,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                                 <span id="dash-role-badge" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-navydeep text-stonesurface">
                                     Modaliteti: Klient / Blerës
                                 </span>
-                                <h2 class="text-xl font-extrabold text-navydeep mt-2">Paneli Live i Përdoruesit</h2>
+                                <h2 class="text-xl font-extrabold text-navydeep mt-2">Paneli i përdoruesit në kohë reale</h2>
                             </div>
                             <div class="w-10 h-10 rounded-xl bg-stonecanvas border border-stoneborder flex items-center justify-center text-burgundy-600">
                                 <i data-lucide="wallet" class="w-5 h-5"></i>
@@ -1374,7 +1391,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             </select>
                         </div>
 
-                        <!-- Bilanci Escrow -->
+                        <!-- Bilanci mbajtje e sigurt e pagesës -->
                         <div class="grid grid-cols-2 gap-3.5">
                             <div class="p-4 rounded-2xl bg-stonecanvas border border-stoneborder">
                                 <div class="text-[11px] font-bold uppercase tracking-wider text-burgundy-700">Pagesa të mbrojtura</div>
@@ -1397,18 +1414,18 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             <ul id="dash-listings-list" class="space-y-2.5">
                                 <li class="p-3.5 rounded-xl bg-stonecanvas border border-stoneborder flex items-center justify-between text-xs">
                                     <div class="min-w-0 pr-2">
-                                        <div class="font-bold text-navydeep">Instalime Elektrike & Ndriçim</div>
+                                        <div class="font-bold text-navydeep">Instalime elektrike dhe ndriçim</div>
                                         <div class="text-warmbrown-muted">Aftësi Pro • Shkodër • 1,500 Lekë/orë</div>
                                     </div>
                                     <div class="flex items-center gap-2 shrink-0">
                                         <span class="px-2.5 py-1 rounded-full bg-burgundy-50 text-burgundy-700 border border-burgundy-100 font-bold">Aktiv</span>
-                                        <button type="button" onclick="removeDashboardListing(this)" aria-label="Fshi listimin Instalime Elektrike & Ndriçim" title="Fshi listimin" class="w-9 h-9 rounded-lg border border-red-200 text-red-500 hover:bg-red-50 flex items-center justify-center transition-colors"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                                        <button type="button" onclick="removeDashboardListing(this)" aria-label="Fshi listimin Instalime elektrike dhe ndriçim" title="Fshi listimin" class="w-9 h-9 rounded-lg border border-red-200 text-red-500 hover:bg-red-50 flex items-center justify-center transition-colors"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
                                     </div>
                                 </li>
                                 <li class="p-3.5 rounded-xl bg-stonecanvas border border-stoneborder flex items-center justify-between text-xs">
                                     <div class="min-w-0 pr-2">
                                         <div class="font-bold text-navydeep">Qira Trapano SDS-Plus</div>
-                                        <div class="text-warmbrown-muted">Aftësi Rent • Ditore • 1,200 Lekë/ditë</div>
+                                        <div class="text-warmbrown-muted">Aftësi me Qira • Ditore • 1,200 Lekë/ditë</div>
                                     </div>
                                     <div class="flex items-center gap-2 shrink-0">
                                         <span class="px-2.5 py-1 rounded-full bg-navydeep text-stonesurface font-bold">I lirë</span>
@@ -1428,21 +1445,21 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
     <footer class="bg-navydeep text-stonesurface border-t border-navymid py-10 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-stonecanvas/80">
             <div class="flex items-center gap-2">
-                <span class="font-display font-extrabold text-lg text-white">AKSER<span class="text-warmbrown-sand">.</span></span>
+                <span class="font-display font-extrabold text-lg text-white">ZejaFill<span class="text-warmbrown-sand">.</span></span>
                 <span>— Një platformë. Mundësi pa kufi.</span>
             </div>
             <div class="flex flex-wrap items-center gap-4 font-semibold">
                 <button onclick="navigateTo('pro')" class="hover:text-white transition-colors">Aftësi Pro</button>
-                <button onclick="navigateTo('young')" class="hover:text-white transition-colors">Aftësi Young</button>
-                <button onclick="navigateTo('academy')" class="hover:text-white transition-colors">Aftësi Academy</button>
-                <button onclick="navigateTo('rent')" class="hover:text-white transition-colors">Aftësi Rent</button>
+                <button onclick="navigateTo('young')" class="hover:text-white transition-colors">Aftësi për të Rinjtë</button>
+                <button onclick="navigateTo('academy')" class="hover:text-white transition-colors">Aftësi Akademi</button>
+                <button onclick="navigateTo('rent')" class="hover:text-white transition-colors">Aftësi me Qira</button>
                 <button onclick="navigateTo('dashboard')" class="hover:text-white transition-colors">Paneli</button>
             </div>
         </div>
     </footer>
 
     <!-- ==================== MODALET INTERAKTIVE ==================== -->
-    <!-- 1. Modal Rezervimi / Porosie / Qiraje me Escrow -->
+    <!-- 1. Modal Rezervimi / Porosie / Qiraje me mbajtje e sigurt e pagesës -->
     <div id="action-modal" class="fixed inset-0 z-50 hidden items-center justify-center glass-backdrop p-4">
         <div class="bg-stonesurface rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-stoneborder view-enter">
             <div class="px-6 py-4 bg-stonecanvas border-b border-stoneborder flex items-center justify-between">
@@ -1476,10 +1493,10 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                     <textarea id="action-notes" rows="2" required placeholder="Shkruani detajet e kërkesës ose adresën..." class="w-full px-3.5 py-2.5 rounded-xl bg-stonecanvas border border-stoneborder text-sm text-navydeep focus:outline-none focus:border-burgundy-600"></textarea>
                 </div>
 
-                <!-- Përmbledhja Escrow -->
+                <!-- Përmbledhja mbajtje e sigurt e pagesës -->
                 <div class="p-4 rounded-2xl bg-navydeep text-stonesurface border border-navymid flex items-center justify-between">
                     <div>
-                        <div class="text-xs font-bold text-warmbrown-sand">🔒 Mbrojtje Pagese Escrow</div>
+                        <div class="text-xs font-bold text-warmbrown-sand">🔒 Mbrojtje Pagese mbajtje e sigurt e pagesës</div>
                         <div class="text-[11px] text-stonecanvas/80">Shuma mbahet e sigurt deri në konfirmimin e përfundimit</div>
                     </div>
                     <div id="action-escrow-total" class="font-display font-extrabold text-lg text-white">1,500 Lekë</div>
@@ -1488,7 +1505,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 <div class="flex items-center justify-end gap-2.5 pt-2">
                     <button type="button" onclick="closeModal('action-modal')" class="px-4 py-2.5 rounded-xl text-xs font-bold text-warmbrown-muted hover:bg-stonecanvas">Anulo</button>
                     <button type="submit" id="action-submit-btn" class="px-6 py-2.5 rounded-xl bg-burgundy-600 hover:bg-burgundy-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-all">
-                        Konfirmo me Escrow
+                        Konfirmo me mbajtje e sigurt e pagesës
                     </button>
                 </div>
             </form>
@@ -1497,7 +1514,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 
     
 
-    <!-- 3. Modal Detaje Programi Shkolle (Aftësi Academy) -->
+    <!-- 3. Modal Detaje Programi Shkolle (Aftësi Akademi) -->
     <div id="school-modal" class="fixed inset-0 z-50 hidden items-center justify-center glass-backdrop p-4">
         <div class="bg-stonesurface rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-stoneborder view-enter">
             <div class="px-6 py-4 bg-stonecanvas border-b border-stoneborder flex items-center justify-between">
@@ -1640,7 +1657,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 {
                     id: 'y1',
                     name: 'J. K.',
-                    category: 'Content & Media',
+                    category: 'Krijim përmbajtjeje dhe media',
                     city: 'Shkodër',
                     freeToday: true,
                     weeklyAvail: 'E lirë sot (14:00–20:00) • E Mërkurë – E Shtunë',
@@ -1652,7 +1669,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 {
                     id: 'y2',
                     name: 'D. H.',
-                    category: 'Evente & Parkim',
+                    category: 'Evente dhe parkim',
                     city: 'Tiranë',
                     freeToday: true,
                     weeklyAvail: 'I lirë sot (15:00–23:00) • Fundjava e plotë',
@@ -1664,19 +1681,19 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 {
                     id: 'y3',
                     name: 'K. L.',
-                    category: 'Babysitting',
+                    category: 'Kujdes për fëmijë',
                     city: 'Tiranë',
                     freeToday: false,
                     weeklyAvail: 'E Hënë – E Premte (15:30–19:30)',
                     rateText: '850 Lekë / orë',
                     unitPrice: 850,
-                    portfolio: 'Babysitting i sigurt, lojëra edukative & ndihmë me detyrat e shkollës.',
+                    portfolio: 'Kujdes për fëmijë i sigurt, lojëra edukative & ndihmë me detyrat e shkollës.',
                     initials: 'KL'
                 },
                 {
                     id: 'y4',
                     name: 'L. P.',
-                    category: 'Art & Dizajn',
+                    category: 'Art dhe dizajn',
                     city: 'Shkodër',
                     freeToday: true,
                     weeklyAvail: 'I lirë sot (11:00–18:00) • Çdo ditë pas 14:00',
@@ -1688,13 +1705,13 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 {
                     id: 'y5',
                     name: 'S. G.',
-                    category: 'Modeling & Promovim',
+                    category: 'Modelim & Promovim',
                     city: 'Durrës',
                     freeToday: false,
                     weeklyAvail: 'E Enjte – E Diel',
                     rateText: '1,600 Lekë / orë',
                     unitPrice: 1600,
-                    portfolio: 'Modeling për veshje & aksesorë, prezantim produktesh dhe promovim në evente.',
+                    portfolio: 'Modelim për veshje & aksesorë, prezantim produktesh dhe promovim në evente.',
                     initials: 'SG'
                 },
                 {
@@ -1991,7 +2008,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                                 <div>
                                     <div class="flex flex-wrap items-center gap-1.5">
                                         <h3 class="font-bold text-navydeep text-base">${p.name}</h3>
-                                        ${p.verified ? '<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-burgundy-50 text-burgundy-700 border border-burgundy-100">I Verifikuar ✓</span>' : ''}
+                                        ${p.verified ? '<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-burgundy-50 text-burgundy-700 border border-burgundy-100">I verifikuar ✓</span>' : ''}
                                     </div>
                                     <p class="text-xs text-warmbrown-muted font-medium">${p.trade} • ${p.city} • ${p.exp}</p>
                                 </div>
@@ -2009,7 +2026,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 
                         <div class="w-full p-3 rounded-2xl bg-stonecanvas border border-stoneborder mb-4">
                             <div class="flex items-center justify-between text-xs font-bold text-navydeep">
-                                <span class="flex items-center gap-1.5"><i data-lucide="message-circle" class="w-3.5 h-3.5 text-burgundy-600"></i> Reviews</span>
+                                <span class="flex items-center gap-1.5"><i data-lucide="message-circle" class="w-3.5 h-3.5 text-burgundy-600"></i> Vlerësime</span>
                                 <span class="text-burgundy-700">★ ${p.rating.toFixed(1)} / 5</span>
                             </div>
                             <p class="text-[11px] text-warmbrown-muted mt-1">${p.reviews} vlerësime nga klientët</p>
@@ -2040,14 +2057,14 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             renderProPage();
         }
 
-        // --- FAQJA 3: AFTËSI YOUNG ---
+        // --- FAQJA 3: AFTËSI PËR TË RINJTË ---
         function toggleYoungFreeFilter() {
             state.youngFreeOnly = !state.youngFreeOnly;
             const btn = document.getElementById('young-free-toggle');
             if (state.youngFreeOnly) {
                 btn.classList.remove('bg-burgundy-50', 'text-burgundy-700');
                 btn.classList.add('bg-burgundy-600', 'text-white');
-                showToast('Filtri "Jam i lirë sot" aktiv', 'Po shfaqen të rinjtë që kanë shënuar se janë të disponueshëm sot.');
+                showToast('Filtri "Jam i lirë sot" u aktivizua', 'Po shfaqen të rinjtë që kanë shënuar se janë të disponueshëm sot.');
             } else {
                 btn.classList.add('bg-burgundy-50', 'text-burgundy-700');
                 btn.classList.remove('bg-burgundy-600', 'text-white');
@@ -2068,7 +2085,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 return mFree && mCat && mCity && mQ;
             });
 
-            document.getElementById('young-results-count').textContent = `${list.length} profile rinore`;
+            document.getElementById('young-results-count').textContent = `${list.length} profile të të rinjve`;
             const grid = document.getElementById('young-grid');
 
             if (list.length === 0) {
@@ -2089,7 +2106,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                                     <p class="text-xs font-semibold text-burgundy-600">${y.category} • ${y.city}</p>
                                 </div>
                             </div>
-                            ${y.freeToday ? '<span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-burgundy-600 text-white shrink-0">🟢 I lirë sot</span>' : '<span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-stonecanvas text-warmbrown-muted border border-stoneborder shrink-0">Part-time</span>'}
+                            ${y.freeToday ? '<span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-burgundy-600 text-white shrink-0">🟢 I lirë sot</span>' : '<span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-stonecanvas text-warmbrown-muted border border-stoneborder shrink-0">Me kohë të pjesshme</span>'}
                         </div>
 
                         <div class="p-3 rounded-2xl bg-stonecanvas border border-stoneborder text-xs font-medium text-navydeep mb-3">
@@ -2097,7 +2114,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         </div>
 
                         <p class="text-xs text-warmbrown-muted leading-relaxed mb-4">
-                            <strong class="text-navydeep">Mini-portofol:</strong> ${y.portfolio}
+                            <strong class="text-navydeep">Portofol i shkurtër:</strong> ${y.portfolio}
                         </p>
                     </div>
 
@@ -2107,7 +2124,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                             <span class="font-display font-extrabold text-lg text-navydeep">${y.rateText}</span>
                         </div>
                         <div class="grid grid-cols-2 gap-2.5">
-                            <button onclick="openActionModal('Angazho Tani', '${y.name}', '${y.category} • ${y.city}', '${y.rateText}', ${y.unitPrice}, 'Numri i Orëve / Njësive', 'Angazho me Escrow')" class="py-2.5 px-3 rounded-xl bg-burgundy-600 hover:bg-burgundy-700 text-white text-xs font-bold transition-colors">
+                            <button onclick="openActionModal('Angazho Tani', '${y.name}', '${y.category} • ${y.city}', '${y.rateText}', ${y.unitPrice}, 'Numri i Orëve / Njësive', 'Angazho me mbajtje e sigurt e pagesës')" class="py-2.5 px-3 rounded-xl bg-burgundy-600 hover:bg-burgundy-700 text-white text-xs font-bold transition-colors">
                                 Angazho Tani
                             </button>
                             <button onclick="openActionModal('Dërgo Mesazh', '${y.name}', '${y.category} • ${y.city}', '${y.rateText}', ${y.unitPrice}, 'Orë të parashikuara', 'Dërgo Mesazhin')" class="py-2.5 px-3 rounded-xl bg-stonecanvas hover:bg-stoneborder/60 text-navydeep border border-stoneborder text-xs font-bold transition-colors">
@@ -2119,7 +2136,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             `).join('');
         }
 
-        // --- FAQJA 4: AFTËSI ACADEMY ---
+        // --- FAQJA 4: AFTËSI AKADEMI ---
         function switchAcademyTab(tabKey) {
             state.academyTab = tabKey;
             document.querySelectorAll('.acad-tab').forEach(btn => {
@@ -2230,7 +2247,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             showToast('Kërkesa u dërgua', `Kontaktuat ${sc ? sc.name : 'shkollën'} për programe, praktika dhe porosi të mbikëqyrura.`);
         }
 
-        // --- FAQJA 5: AFTËSI RENT ---
+        // --- FAQJA 5: AFTËSI ME QIRA ---
         function renderRentPage() {
             const type = document.getElementById('rent-filter-type').value;
             const duration = document.getElementById('rent-filter-duration').value;
@@ -2342,16 +2359,16 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 nameLabel.textContent = 'Emri dhe Mbiemri (I Ri / Nxënës)';
                 adaptive.innerHTML = `
                     <div>
-                        <label class="block text-xs font-bold text-navydeep mb-1.5">Talenti ose Shërbimi Part-Time</label>
+                        <label class="block text-xs font-bold text-navydeep mb-1.5">Talenti ose shërbimi me kohë të pjesshme</label>
                         <select class="w-full px-4 py-2.5 rounded-xl bg-stonecanvas border border-stoneborder text-sm font-semibold text-navydeep">
-                            <option>Content & Media (foto, video, montazh, rrjete sociale)</option>
-                            <option>Modeling & Promovim</option>
+                            <option>Krijim përmbajtjeje dhe media (foto, video, montazh, rrjete sociale)</option>
+                            <option>Modelim & Promovim</option>
                             <option>Muzikë</option>
-                            <option>Art & Dizajn</option>
+                            <option>Art dhe dizajn</option>
                             <option>Sport</option>
                             <option>Kujdes për kafshët</option>
-                            <option>Babysitting</option>
-                            <option>Asistencë në evente & parkim</option>
+                            <option>Kujdes për fëmijë</option>
+                            <option>Asistencë në organizim eventesh dhe parkim</option>
                         </select>
                     </div>`;
             } else if (profileKey === 'school') {
@@ -2469,7 +2486,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             }
 
             closeModal('action-modal');
-            showToast('Kërkesa u regjistrua 🔒', `${itemTitle} — ${totalText}. Mbrojtur me sistemin Escrow.`);
+            showToast('Kërkesa u regjistrua 🔒', `${itemTitle} — ${totalText}. Mbrojtur me sistemin mbajtje e sigurt e pagesës.`);
         }
 
         function closeModal(modalId) {
@@ -2508,52 +2525,52 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
     root.setAttribute('lang', savedLang);
 
     const translations = {
-        "Home": "Home",
-        "Aftësi Pro": "Skills Pro",
-        "Aftësi Young": "Skills Young",
-        "Aftësi Academy": "Skills Academy",
-        "Aftësi Rent": "Skills Rent",
-        "Regjistrohu / Paneli": "Sign up / Dashboard",
-        "Regjistrohu / Paneli i Kontrollit": "Sign up / Control Panel",
-        "Platformë Digjitale e Zhvilluar për Qytetarë, Biznese & Shkolla": "A Digital Platform for People, Businesses & Schools",
-        "Platforma Digjitale e Aftësive dhe Mundësive": "Digital Skills & Opportunities Platform",
-        "Ekosistem Digjital": "Digital Ecosystem",
-        "Lidhim aftësitë me mundësitë.": "Connecting skills with opportunities.",
-        "Eksploro mundësitë": "Explore opportunities",
-        "Shërbime & Zanate": "Services & Trades",
-        "Punë Fleksibël": "Flexible Work",
-        "Shkolla & Praktika": "Schools & Internships",
-        "Qira Veglash & Ambientesh": "Tools & Spaces Rental",
-        "Kërko shërbim ose aftësi": "Find a service or skill",
-        "Kërko": "Search",
-        "Të gjitha kategoritë": "All categories",
-        "Qyteti": "City",
-        "Disponueshmëria": "Availability",
-        "I disponueshëm sot": "Available today",
-        "Me rezervim": "By reservation",
-        "Nuk jam i disponueshëm": "Unavailable",
-        "Listimet & Aktiviteti Im": "My Listings & Activity",
-        "Shto Listim të Shpejtë": "Add Quick Listing",
-        "Paneli Live i Përdoruesit": "Live User Dashboard",
-        "Pagesa të mbrojtura": "Protected Payments",
-        "Bilanci": "Balance",
-        "Tarifa": "Rate",
-        "Angazho Tani": "Hire Now",
-        "Dërgo Mesazh": "Send Message",
-        "Reviews": "Reviews",
-        "Vetëm të verifikuarit 4.3 e sipër": "Verified only, 4.3+",
-        "Sot": "Today",
-        "Me rezervim": "By reservation",
-        "Publiko": "Publish",
-        "Ruaj": "Save",
-        "Anulo": "Cancel",
-        "Mbyll": "Close",
-        "Emri": "Name",
-        "Mbiemri": "Surname",
-        "Email": "Email",
-        "Fjalëkalimi": "Password",
-        "Hyr": "Log in",
-        "Dil": "Log out"
+        "Kryefaqja": "Kryefaqja",
+        "Aftësi Pro": "Aftësi Pro",
+        "Aftësi për të Rinjtë": "Aftësi për të Rinjtë",
+        "Aftësi Akademi": "Aftësi Akademi",
+        "Aftësi me Qira": "Aftësi me Qira",
+        "Regjistrohu / Paneli": "Regjistrohu / Paneli",
+        "Regjistrohu / Paneli i Kontrollit": "Regjistrohu / Paneli i kontrollit",
+        "Platformë digjitale për qytetarë, biznese dhe shkolla": "Platformë digjitale për qytetarë, biznese dhe shkolla",
+        "Platforma Digjitale e Aftësive dhe Mundësive": "Platformë digjitale e aftësive dhe mundësive",
+        "Ekosistem Digjital": "Ekosistem digjital",
+        "Lidhim aftësitë me mundësitë.": "Lidhim aftësitë me mundësitë.",
+        "Eksploro mundësitë": "Eksploro mundësitë",
+        "Shërbime & Zanate": "Shërbime dhe zanate",
+        "Punë Fleksibël": "Punë fleksibël",
+        "Shkolla & Praktika": "Shkolla dhe praktika",
+        "Qira Veglash & Ambientesh": "Qira veglash dhe hapësirash",
+        "Kërko shërbim ose aftësi": "Kërko shërbim ose aftësi",
+        "Kërko": "Kërko",
+        "Të gjitha kategoritë": "Të gjitha kategoritë",
+        "Qyteti": "Qyteti",
+        "Disponueshmëria": "Disponueshmëria",
+        "I disponueshëm sot": "I disponueshëm sot",
+        "Me rezervim": "Me rezervim",
+        "Nuk jam i disponueshëm": "I padisponueshëm",
+        "Listimet & Aktiviteti Im": "Listimet dhe aktiviteti im",
+        "Shto Listim të Shpejtë": "Shto listim të shpejtë",
+        "Paneli i përdoruesit në kohë reale": "Paneli i përdoruesit",
+        "Pagesa të mbrojtura": "Pagesa të mbrojtura",
+        "Bilanci": "Bilanci",
+        "Tarifa": "Tarifa",
+        "Angazho Tani": "Angazho tani",
+        "Dërgo Mesazh": "Dërgo mesazh",
+        "Vlerësime": "Vlerësime",
+        "Vetëm të verifikuarit 4.3 e sipër": "Vetëm të verifikuarit, me vlerësim 4,3+",
+        "Sot": "Sot",
+        "Me rezervim": "Me rezervim",
+        "Publiko": "Publiko",
+        "Ruaj": "Ruaj",
+        "Anulo": "Anulo",
+        "Mbyll": "Mbyll",
+        "Emri": "Emri",
+        "Mbiemri": "Mbiemri",
+        "Posta elektronike": "Posta elektronike",
+        "Fjalëkalimi": "Fjalëkalimi",
+        "Hyr": "Hyr",
+        "Dil": "Dil"
     };
     const originals = new WeakMap();
 
@@ -2600,7 +2617,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             if (window.lucide) lucide.createIcons();
         }
         const btn = document.getElementById('theme-toggle');
-        if (btn) btn.title = next === 'dark' ? 'Kalo në Light mode' : 'Kalo në Dark mode';
+        if (btn) btn.title = next === 'dark' ? 'Kalo në modalitetin e ndriçuar' : 'Kalo në modalitetin e errët';
     };
     window.toggleLanguageMenu = function () {
         const menu = document.getElementById('language-menu');
@@ -2652,7 +2669,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
     html, body { background:#171B25 !important; color:#F5F3F4 !important; }
     /* Hide any remaining preference controls, including responsive duplicates. */
     #theme-toggle, #language-toggle, #language-menu { display:none !important; }
-    /* Home category cards: strong contrast for every icon on dark cards. */
+    /* Kryefaqja category cards: strong contrast for every icon on dark cards. */
     .akser-category-card,
     html[data-aft-theme="dark"] .akser-category-card {
         background:#252F40 !important;
@@ -2727,7 +2744,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 
 <style id="akser-burgundy-options-final">
   :root { --akser-burgundy:#642036; --akser-burgundy-deep:#4B182B; --akser-burgundy-border:#96506A; }
-  /* All formerly beige filter and option panels now use AKSER burgundy. */
+  /* All formerly beige filter and option panels now use ZejaFill burgundy. */
   .bio-filter-panel,
   #view-pro .mt-8, #view-young .mt-8, #view-rent .mt-8,
   #view-pro .rounded-2xl.bg-white, #view-young .rounded-2xl.bg-white,
@@ -2801,7 +2818,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <style id="akser-card-text-contrast">
-  /* Keep headings, prices and counts clear on AKSER's dark card backgrounds. */
+  /* Keep headings, prices and counts clear on ZejaFill's dark card backgrounds. */
   html[data-aft-theme="dark"] :is(
     #view-home, #view-pro, #view-young, #view-academy,
     #view-rent, #view-bio, #view-dashboard
