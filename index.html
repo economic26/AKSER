@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZejaFill — Një platformë. Mundësi pa kufi.</title>
+    <title>Vron — pasqyrën e jetës s'vet!</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
@@ -396,7 +396,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 </style>
 
 
-<style id="zejafill-single-line-navigation">
+<style id="vron-single-line-navigation">
     @media (min-width: 1024px) {
         header .max-w-7xl { max-width: none; width: 100%; }
         header .flex.items-center.justify-between { flex-wrap: nowrap; }
@@ -420,9 +420,8 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
                 <!-- Logo -->
-                <button onclick="navigateTo('home')" class="akser-brand flex items-center gap-3 text-left group focus:outline-none" aria-label="Kryefaqja e ZejaFill">
-                    <span class="akser-mark" aria-hidden="true"><svg viewBox="0 0 100 100" role="img" focusable="false"><path d="M8 82 49 13 49 88 92 88"/><path d="M23 61 89 55"/><path d="M49 13h42"/><path d="M51 15c20 1 30 13 30 24 0 10-8 17-30 17"/><path d="m50 61 29 27"/></svg></span>
-                    <span class="flex flex-col"><strong class="text-2xl sm:text-[27px] font-extrabold tracking-[.08em] text-white">ZejaFill<span class="text-[#D4B996]">.</span></strong><small class="hidden sm:block text-[9px] uppercase tracking-[.22em] text-white/60">Mëso · Krijo · Puno · Zhvillohu</small></span>
+                <button onclick="navigateTo('home')" class="akser-brand flex items-center text-left group focus:outline-none" aria-label="Kryefaqja e Vron">
+                    <span class="vron-logo-crop"><img src="logo.png" alt="Vron — pasqyrën e jetës s'vet!" /></span>
                 </button>
 
                 <!-- Navigimi Desktop -->
@@ -446,7 +445,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <span>🌿</span> Organike
                     </button>
                 </nav>
-                <!-- Theme and language controls removed: ZejaFill uses Albanian dark mode only. -->
+                <!-- Theme and language controls removed: Vron uses Albanian dark mode only. -->
                 <!-- Butoni Regjistrohu / Paneli & Hamburger Mobile -->
                 <div class="flex items-center gap-2.5">
                     <button data-nav="dashboard" onclick="navigateTo('dashboard')" class="nav-cta px-4 py-2.5 rounded-xl bg-burgundy-600 hover:bg-burgundy-700 text-white text-xs sm:text-sm font-semibold shadow-sm hover:shadow transition-all flex items-center gap-1.5">
@@ -504,8 +503,8 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
         <!-- FAQJA 1: HOME                              -->
         <!-- ========================================================= -->
         <section id="view-home" class="page-view view-enter">
-            <!-- ZejaFill premium hero -->
-            <section class="akser-hero" aria-label="ZejaFill — mundësi për të gjithë">
+            <!-- Vron premium hero -->
+            <section class="akser-hero" aria-label="Vron — mundësi për të gjithë">
                 <div class="akser-hero-photo" aria-hidden="true"></div>
                 <div class="akser-hero-shade" aria-hidden="true"></div>
                 <div class="akser-hero-watermark" aria-hidden="true">A</div>
@@ -515,8 +514,8 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <h1>Potenciali yt,<br>mundësitë <em>e tua.</em></h1>
                         <p>Mëso. Krijo. Puno. Zhvillohu.</p>
                         <div class="akser-hero-actions">
-                            <button onclick="navigateTo('pro')" class="akser-primary-btn">Eksploro ZejaFill <i data-lucide="arrow-right"></i></button>
-                            <button onclick="navigateTo('dashboard')" class="akser-outline-btn">Bëhu pjesë e ZejaFill</button>
+                            <button onclick="navigateTo('pro')" class="akser-primary-btn">Eksploro Vron <i data-lucide="arrow-right"></i></button>
+                            <button onclick="navigateTo('dashboard')" class="akser-outline-btn">Bëhu pjesë e Vron</button>
                         </div>
                         <div class="akser-trust-line"><i data-lucide="sparkles"></i> Një vend për të mësuar, krijuar dhe ecur përpara</div>
                     </div>
@@ -560,22 +559,22 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 
                     <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
-                            <div class="text-2xl mb-2">🏠</div>
+                            <div class="text-2xl mb-2"><span class="vron-gold-icon">🏠</span></div>
                             <h4 class="font-bold text-navydeep text-base mb-1">Qytetarët & Bizneset</h4>
                             <p class="text-xs text-warmbrown-muted leading-relaxed">Gjejnë shpejt mjeshtër, ndihmë me orë, produkte artizanale dhe pajisje pa blerje të shtrenjta.</p>
                         </div>
                         <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
-                            <div class="text-2xl mb-2">🛠️</div>
+                            <div class="text-2xl mb-2"><span class="vron-gold-icon">🛠️</span></div>
                             <h4 class="font-bold text-navydeep text-base mb-1">Profesionistët & Pronarët</h4>
                             <p class="text-xs text-warmbrown-muted leading-relaxed">Fitojnë porosi të strukturuara dhe japin me qira vegla apo ambiente pune të papërdorura.</p>
                         </div>
                         <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
-                            <div class="text-2xl mb-2">⚡</div>
+                            <div class="text-2xl mb-2"><span class="vron-gold-icon">⚡</span></div>
                             <h4 class="font-bold text-navydeep text-base mb-1">Të Rinjtë & Nxënësit</h4>
                             <p class="text-xs text-warmbrown-muted leading-relaxed">Kthejnë talentin dhe kohën e lirë në të ardhura, praktika reale dhe portofol të vërtetuar.</p>
                         </div>
                         <div class="p-6 rounded-2xl bg-stonesurface border border-stoneborder shadow-card">
-                            <div class="text-2xl mb-2">🎓</div>
+                            <div class="text-2xl mb-2"><span class="vron-gold-icon">🎓</span></div>
                             <h4 class="font-bold text-navydeep text-base mb-1">Shkollat Profesionale</h4>
                             <p class="text-xs text-warmbrown-muted leading-relaxed">Promovojnë degët, verifikojnë kompetencat dhe lidhin nxënësit me klientët e parë.</p>
                         </div>
@@ -597,7 +596,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <button onclick="navigateTo('pro')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-burgundy-600 shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-100 flex items-center justify-center text-2xl">🛠️</span>
+                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-100 flex items-center justify-center text-2xl"><span class="vron-gold-icon">🛠️</span></span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-burgundy-700 bg-burgundy-50 border border-burgundy-100 px-3 py-1 rounded-full">Shtylla 01</span>
                                 </div>
                                 <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI PRO</h3>
@@ -615,7 +614,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <button onclick="navigateTo('young')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-navydeep shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl">⚡</span>
+                                    <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl"><span class="vron-gold-icon">⚡</span></span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 02</span>
                                 </div>
                                 <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI PËR TË RINJTË</h3>
@@ -633,7 +632,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <button onclick="navigateTo('academy')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-burgundy-600 shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-100 flex items-center justify-center text-2xl">🎓</span>
+                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-100 flex items-center justify-center text-2xl"><span class="vron-gold-icon">🎓</span></span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-burgundy-700 bg-burgundy-50 border border-burgundy-100 px-3 py-1 rounded-full">Shtylla 03</span>
                                 </div>
                                 <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI AKADEMI</h3>
@@ -651,7 +650,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <button onclick="navigateTo('rent')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-navydeep shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl">🔑</span>
+                                    <span class="w-12 h-12 rounded-2xl bg-navydeep text-stonesurface flex items-center justify-center text-2xl"><span class="vron-gold-icon">🔑</span></span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 04</span>
                                 </div>
                                 <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">AFTËSI ME QIRA</h3>
@@ -669,7 +668,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                         <button onclick="navigateTo('bio')" class="text-left p-7 sm:p-8 rounded-3xl bg-stonecanvas hover:bg-stonesurface border border-stoneborder hover:border-burgundy-600 shadow-card hover:shadow-card-hover transition-all group flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
-                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-700 text-stonesurface flex items-center justify-center text-2xl">🌿</span>
+                                    <span class="w-12 h-12 rounded-2xl bg-burgundy-700 text-stonesurface flex items-center justify-center text-2xl"><span class="vron-gold-icon">🌿</span></span>
                                     <span class="text-xs font-bold uppercase tracking-wider text-navydeep bg-stonecanvas border border-stoneborder px-3 py-1 rounded-full">Shtylla 05</span>
                                 </div>
                                 <h3 class="text-2xl font-display font-extrabold text-navydeep mb-2 group-hover:text-burgundy-600 transition-colors">PRODUKTE ORGANIKE</h3>
@@ -1126,16 +1125,49 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
             <div class="bg-stonesurface border-b border-stoneborder py-10 sm:py-14">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-100 text-burgundy-700 text-xs font-bold mb-3">
-                        <span>🌿</span><span>ZejaFill Organike • Nga toka në tryezën tënde</span>
+                        <span>🌿</span><span>Vron Organike • Nga toka në tryezën tënde</span>
                     </div>
                     <h1 class="text-3xl sm:text-5xl font-extrabold text-navydeep">Organike — produkte vendase, direkt nga prodhuesit</h1>
                     <p class="text-sm sm:text-base text-warmbrown-muted mt-2 max-w-3xl">
                         Zbulo fruta, perime dhe produkte të tjera të kultivuara nga fermerë dhe familje prodhuese. Bli drejtpërdrejt nga njerëzit që i rrisin dhe i përgatisin.
                     </p>
+                    <section class="vron-impact mt-10" aria-labelledby="impact-title">
+                        <div class="max-w-7xl mx-auto">
+                            <div class="max-w-3xl mb-6">
+                                <span class="text-xs font-bold uppercase tracking-[.18em] text-emerald-300">Vlera që shkojnë përtej produktit</span>
+                                <h2 id="impact-title" class="text-2xl sm:text-3xl font-extrabold mt-2">Një ndikim që nis nga toka dhe arrin te komuniteti</h2>
+                                <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-300">Vron Organike mund të lidhë prodhuesit vendas me konsumatorët dhe të krijojë hapësirë për njohuri, zgjedhje më të informuara dhe bashkëpunim lokal. Zgjidh një temë për të parë si mund të marrë formë ky ndikim.</p>
+                            </div>
+                            <div class="vron-impact-layout">
+                                <div class="vron-impact-tabs" role="tablist" aria-label="Fushat e ndikimit të Vron Organike">
+                                    <button type="button" role="tab" id="impact-tab-environment" aria-controls="impact-panel" aria-selected="true" tabindex="0" data-impact="environment"><span class="vron-gold-icon">🌱</span> Mjedisi</button>
+                                    <button type="button" role="tab" id="impact-tab-education" aria-controls="impact-panel" aria-selected="false" tabindex="-1" data-impact="education"><span class="vron-gold-icon">📚</span> Arsimi</button>
+                                    <button type="button" role="tab" id="impact-tab-community" aria-controls="impact-panel" aria-selected="false" tabindex="-1" data-impact="community"><span class="vron-gold-icon">🤝</span> Shoqëria dhe komuniteti</button>
+                                    <button type="button" role="tab" id="impact-tab-economy" aria-controls="impact-panel" aria-selected="false" tabindex="-1" data-impact="economy"><span class="vron-gold-icon">🧺</span> Fermerët dhe ekonomia lokale</button>
+                                    <button type="button" role="tab" id="impact-tab-health" aria-controls="impact-panel" aria-selected="false" tabindex="-1" data-impact="health"><span class="vron-gold-icon">🍎</span> Shëndeti dhe ndërgjegjësimi ushqimor</button>
+                                    <button type="button" role="tab" id="impact-tab-sustainability" aria-controls="impact-panel" aria-selected="false" tabindex="-1" data-impact="sustainability"><span class="vron-gold-icon">♻️</span> Qëndrueshmëria</button>
+                                </div>
+                                <article id="impact-panel" class="vron-impact-panel" role="tabpanel" aria-labelledby="impact-tab-environment" tabindex="0" aria-live="polite">
+                                    <span class="vron-impact-kicker">Fusha e ndikimit</span>
+                                    <h3 id="impact-panel-title">Mjedisi dhe kujdesi për tokën</h3>
+                                    <p id="impact-panel-copy">Duke e bërë më të lehtë gjetjen e prodhimeve pranë vendbanimit, platforma mund të nxisë zinxhirë më të shkurtër furnizimi dhe të ulë distancën mes prodhuesit e blerësit. Informacioni për stinën, origjinën dhe mënyrën e kultivimit mund t'i ndihmojë njerëzit të vlerësojnë praktika që mbrojnë tokën, ujin dhe biodiversitetin. Vron mund t'i japë dukshmëri prodhuesve që zgjedhin metoda më të kujdesshme dhe t'i motivojë konsumatorët të mbështesin këto zgjedhje.</p>
+                                    <span class="vron-impact-note">Ndikimi varet nga praktikat e prodhimit dhe mënyra e zbatimit të platformës.</span>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
                     <div class="mt-8 p-4 sm:p-5 rounded-2xl bio-filter-panel border grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                         <div>
-
-    
+                            <label for="bio-category" class="block text-[11px] font-bold uppercase tracking-wider mb-1.5">Kategoria</label>
+                            <select id="bio-category" class="w-full rounded-xl border px-3 py-3 text-sm">
+                                <option value="">Të gjitha kategoritë</option>
+                                <option value="Vaj ulliri">Vaj ulliri</option>
+                                <option value="Djath Organike">Djathë</option>
+                                <option value="Gjalp Organike">Gjalpë</option>
+                                <option value="Raki">Raki</option>
+                                <option value="Çaj mali">Çaj mali</option>
+                                <option value="Tartuf">Tartuf</option>
+                            </select>
                         </div>
                         <div>
                             <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5">Qyteti</label>
@@ -1262,7 +1294,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
                 <p id="bio-empty" class="hidden text-center text-slate-400 py-10">Nuk u gjetën produkte me këto filtra.</p>
                 <div class="mt-8 rounded-2xl border border-emerald-900/60 bg-emerald-950/20 p-5">
                     <h3 class="font-bold text-emerald-200">Je fermer ose prodhues Organike?</h3>
-                    <p class="text-sm text-slate-300 mt-1">Në ZejaFill Organike mund të prezantosh prodhimet e tua, të vendosësh çmimin, njësinë, qytetin dhe disponueshmërinë. Përpara se produktet të reklamohen si organike të certifikuara, statusi i tyre duhet të verifikohet.</p>
+                    <p class="text-sm text-slate-300 mt-1">Në Vron Organike mund të prezantosh prodhimet e tua, të vendosësh çmimin, njësinë, qytetin dhe disponueshmërinë. Përpara se produktet të reklamohen si organike të certifikuara, statusi i tyre duhet të verifikohet.</p>
                     <button onclick="navigateTo('dashboard')" class="mt-4 px-5 py-3 rounded-xl font-bold text-white bg-burgundy-700 hover:bg-burgundy-600">Regjistrohu si prodhues</button>
                 </div>
             </div>
@@ -1445,7 +1477,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
     <footer class="bg-navydeep text-stonesurface border-t border-navymid py-10 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-stonecanvas/80">
             <div class="flex items-center gap-2">
-                <span class="font-display font-extrabold text-lg text-white">ZejaFill<span class="text-warmbrown-sand">.</span></span>
+                <span class="vron-footer-logo"><img src="logo.png" alt="Vron — pasqyrën e jetës s'vet!" /></span>
                 <span>— Një platformë. Mundësi pa kufi.</span>
             </div>
             <div class="flex flex-wrap items-center gap-4 font-semibold">
@@ -2744,7 +2776,7 @@ html[data-aft-theme="dark"] .akser-category-card{background:#252E3D!important;co
 
 <style id="akser-burgundy-options-final">
   :root { --akser-burgundy:#642036; --akser-burgundy-deep:#4B182B; --akser-burgundy-border:#96506A; }
-  /* All formerly beige filter and option panels now use ZejaFill burgundy. */
+  /* All formerly beige filter and option panels now use Vron burgundy. */
   .bio-filter-panel,
   #view-pro .mt-8, #view-young .mt-8, #view-rent .mt-8,
   #view-pro .rounded-2xl.bg-white, #view-young .rounded-2xl.bg-white,
@@ -2818,7 +2850,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <style id="akser-card-text-contrast">
-  /* Keep headings, prices and counts clear on ZejaFill's dark card backgrounds. */
+  /* Keep headings, prices and counts clear on Vron's dark card backgrounds. */
   html[data-aft-theme="dark"] :is(
     #view-home, #view-pro, #view-young, #view-academy,
     #view-rent, #view-bio, #view-dashboard
@@ -2831,6 +2863,433 @@ document.addEventListener('DOMContentLoaded', function () {
   html[data-aft-theme="dark"] #view-home .inline-flex.rounded-full {
     color: #FFFFFF !important;
   }
+</style>
+
+<style id="vron-brand-impact">
+  .vron-logo-crop { display:block; position:relative; width:clamp(190px,24vw,270px); height:64px; overflow:hidden; border-radius:12px; background:#f6f4ed; flex:none; }
+  .vron-logo-crop img { position:absolute; width:100%; height:100%; inset:0; object-fit:cover; object-position:center 52%; }
+  .vron-footer-logo { display:block; position:relative; width:170px; height:46px; overflow:hidden; border-radius:9px; background:#f6f4ed; flex:none; }
+  .vron-footer-logo img { position:absolute; width:100%; height:100%; inset:0; object-fit:cover; object-position:center 52%; }
+  #view-bio .vron-impact { padding:2.25rem; border:1px solid #405047; border-radius:1.5rem; background:linear-gradient(145deg,#172c2b,#182331); color:#f6f4ed; }
+  .vron-impact-layout { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.5fr); gap:1rem; }
+  .vron-impact-tabs { display:grid; gap:.55rem; align-content:start; }
+  .vron-impact-tabs button { text-align:left; padding:.9rem 1rem; border-radius:.85rem; border:1px solid #42534c; color:#e2e8e3; background:#202e31; font-size:.9rem; font-weight:700; transition:background .2s,border-color .2s,transform .2s; }
+  .vron-impact-tabs button:hover { transform:translateX(2px); border-color:#7da88c; }
+  .vron-impact-tabs button[aria-selected="true"] { color:#fff; background:#275646; border-color:#8bb69a; box-shadow:0 5px 18px #071b1533; }
+  .vron-impact-tabs button:focus-visible { outline:3px solid #b9d8a8; outline-offset:2px; }
+  .vron-impact-panel { min-height:100%; padding:clamp(1.25rem,3vw,2rem); border:1px solid #475951; border-radius:1.2rem; background:rgba(8,19,23,.38); }
+  .vron-impact-kicker { color:#a9d8b5; text-transform:uppercase; letter-spacing:.14em; font-size:.7rem; font-weight:800; }
+  .vron-impact-panel h3 { margin-top:.6rem; font-size:1.35rem; font-weight:800; color:#fff; }
+  .vron-impact-panel p { margin-top:.9rem; color:#d2dad4; font-size:.98rem; line-height:1.8; }
+  .vron-impact-note { display:block; margin-top:1.2rem; color:#a7b5ae; font-size:.78rem; line-height:1.5; }
+  @media(max-width:700px) { .vron-logo-crop { width:190px; height:58px; } #view-bio .vron-impact { padding:1.15rem; } .vron-impact-layout { grid-template-columns:1fr; } .vron-impact-tabs { grid-template-columns:repeat(2,minmax(0,1fr)); } .vron-impact-tabs button { font-size:.78rem; padding:.75rem; } }
+</style>
+<script id="vron-impact-interactions">
+(() => {
+  const details = {
+    environment: { title:'Mjedisi dhe kujdesi për tokën', copy:'Duke e bërë më të lehtë gjetjen e prodhimeve pranë vendbanimit, platforma mund të nxisë zinxhirë më të shkurtër furnizimi dhe të ulë distancën mes prodhuesit e blerësit. Informacioni për stinën, origjinën dhe mënyrën e kultivimit mund t’i ndihmojë njerëzit të vlerësojnë praktika që mbrojnë tokën, ujin dhe biodiversitetin. Vron mund t’i japë dukshmëri prodhuesve që zgjedhin metoda më të kujdesshme dhe t’i motivojë konsumatorët t’i mbështesin.' },
+    education: { title:'Arsimi dhe të mësuarit praktik', copy:'Platforma mund të shërbejë si burim i hapur njohurish rreth stinëve, varieteteve vendase, ruajtjes së ushqimit dhe praktikave bujqësore. Shkollat, të rinjtë dhe familjet mund të mësojnë nga përvoja e fermerëve dhe të lidhin dijen teorike me origjinën e asaj që hanë. Përmbajtje e thjeshtë dhe takime me prodhuesit mund ta kthejnë tregun lokal në një hapësirë mësimi për të gjitha moshat.' },
+    community: { title:'Shoqëria dhe komuniteti', copy:'Lidhjet e drejtpërdrejta mes prodhuesve dhe banorëve mund të forcojnë besimin, bashkëpunimin dhe krenarinë për produktet e zonës. Përfshirja e grave, të rinjve, familjeve prodhuese dhe komuniteteve rurale krijon më shumë mundësi për pjesëmarrje. Tregjet, degustimet dhe aktivitetet e përbashkëta mund të ringjallin marrëdhëniet lokale dhe të ndihmojnë qytetarët të njohin njerëzit pas prodhimit.' },
+    economy: { title:'Fermerët dhe ekonomia lokale', copy:'Një katalog i qasshëm mund t’u japë fermerëve të vegjël dukshmëri dhe një kanal shtesë për të prezantuar prodhimet, çmimet dhe disponueshmërinë. Shitja më pranë konsumatorit mund të ndihmojë në mbajtjen e më shumë vlerës në komunitet, të krijojë kërkesë për produkte sezonale dhe të nxisë bashkëpunimin mes prodhuesve, dyqaneve dhe shërbimeve lokale. Përshkrimet e qarta të origjinës dhe statusit të certifikimit ruajnë besimin.' },
+    health: { title:'Shëndeti dhe ndërgjegjësimi ushqimor', copy:'Informacioni për përbërësit, prejardhjen, stinën dhe mënyrën e prodhimit mund t’i ndihmojë familjet të bëjnë zgjedhje më të informuara. Platforma mund të nxisë kuriozitetin për ushqime të freskëta, receta vendase dhe një dietë të larmishme, pa bërë pretendime mjekësore për produktet. Kur konsumatorët kuptojnë si rritet dhe si ruhet ushqimi, ndërgjegjësimi për cilësinë dhe sigurinë ushqimore bëhet më i madh.' },
+    sustainability: { title:'Qëndrueshmëria dhe e ardhmja', copy:'Qëndrueshmëria vjen nga vendime të vogla e të vazhdueshme: planifikimi sipas sezonit, porositë e qarta, paketimi i arsyeshëm dhe shmangia e humbjes së ushqimit. Vron mund të ndihmojë prodhuesit e blerësit të koordinohen më mirë, të ndajnë njohuri dhe të ndërtojnë marrëdhënie afatgjata. Me transparencë për praktikat dhe origjinën, platforma mund të mbështesë një sistem ushqimor lokal më të qëndrueshëm dhe më rezistent.' }
+  };
+  const tabs=[...document.querySelectorAll('.vron-impact-tabs [role="tab"]')];
+  const panel=document.getElementById('impact-panel');
+  if(!panel || !tabs.length) return;
+  const title=document.getElementById('impact-panel-title');
+  const copy=document.getElementById('impact-panel-copy');
+  function select(tab, focus=false) {
+    tabs.forEach(item=>{ const active=item===tab; item.setAttribute('aria-selected',String(active)); item.tabIndex=active?0:-1; });
+    const item=details[tab.dataset.impact]; if(!item) return;
+    title.textContent=item.title; copy.textContent=item.copy;
+    panel.setAttribute('aria-labelledby',tab.id);
+    if(focus) tab.focus();
+  }
+  tabs.forEach((tab,index)=>{
+    tab.addEventListener('click',()=>select(tab));
+    tab.addEventListener('keydown',event=>{
+      let next=index;
+      if(event.key==='ArrowDown'||event.key==='ArrowRight') next=(index+1)%tabs.length;
+      else if(event.key==='ArrowUp'||event.key==='ArrowLeft') next=(index-1+tabs.length)%tabs.length;
+      else if(event.key==='Home') next=0; else if(event.key==='End') next=tabs.length-1; else return;
+      event.preventDefault(); select(tabs[next],true);
+    });
+  });
+})();
+</script>
+
+
+<style id="vron-aqua-cherry-theme">
+:root {
+  --vron-aqua:#85CED1; --vron-aqua-soft:#16383B; --vron-aqua-mid:#3E8589;
+  --vron-aqua-deep:#9DE1E3; --vron-cherry:#8B1E3F; --vron-cherry-deep:#65142E;
+  --vron-cherry-soft:#3A1825; --vron-white:#F9F5F6; --vron-charcoal:#21171B;
+  --vron-ink:#F7EEF1; --vron-line:#60404B; --vron-muted:#D2BFC6;
+  --akser-burgundy:var(--vron-cherry); --akser-burgundy-dark:var(--vron-cherry-deep);
+  --akser-burgundy-deep:#401321; --akser-burgundy-border:#A9516A;
+  --akser-navy:var(--vron-charcoal); --akser-beige:var(--vron-aqua);
+  --aft-bg:#24161B; --aft-surface:#321B24; --aft-card:#38202A; --aft-line:#64424E;
+  --aft-text:#F7EEF1; --aft-muted:#D2BFC6;
+  --canvas:#24161B; --surface:#321B24; --line:#64424E; --muted:#D2BFC6;
+}
+html,html[data-aft-theme="dark"] { color-scheme:dark!important;background:#24161B!important; }
+body,html body { background:linear-gradient(145deg,#24161B 0%,#30151F 52%,#24161B 100%)!important;color:#F7EEF1!important; }
+main { background:transparent!important; }
+.bg-stonecanvas,html[data-aft-theme="dark"] .bg-stonecanvas { background:#2D1921!important; }
+.bg-stonesurface,.bg-white,html[data-aft-theme="dark"] .bg-white,html[data-aft-theme="dark"] .bg-stonesurface { background:#38202A!important;color:#F7EEF1!important; }
+.border-stoneborder { border-color:#64424E!important; }
+:is(.text-navydeep,.text-warmbrown,.text-gray-900,.text-gray-800,.text-slate-900,.text-slate-800) { color:#FFF7F9!important; }
+:is(.text-warmbrown-muted,.text-slate-400,.text-gray-500) { color:#D2BFC6!important; }
+html[data-aft-theme="dark"] :is(#view-home,#view-pro,#view-young,#view-academy,#view-rent,#view-bio,#view-dashboard) :is(.text-navydeep,.text-warmbrown,.text-burgundy-600,.text-burgundy-700,.text-gray-900,.text-gray-800,.text-slate-900,.text-slate-800) { color:#FFF7F9!important; }
+header,header .bg-stonesurface,#mobile-drawer { background:rgba(48,17,30,.97)!important;color:#FFF7F9!important;border-color:#764052!important; }
+header .nav-link { color:#F4E8EC!important; }
+header .nav-link:hover,header .nav-link[data-active="true"] { color:#142B2D!important;background:#85CED1!important; }
+footer { background:linear-gradient(120deg,#401321,#74172F)!important;color:#fff!important;border-color:#A9516A!important; }
+.akser-hero { background:linear-gradient(120deg,#401321 0%,#7B1837 55%,#30121D 100%)!important; }
+.akser-hero-photo { opacity:.27!important; }
+.akser-hero-shade { background:linear-gradient(90deg,rgba(55,15,29,.97) 0%,rgba(103,21,45,.88) 40%,rgba(73,18,37,.56) 75%,rgba(37,17,25,.2) 100%)!important; }
+.akser-hero-watermark { color:rgba(133,206,209,.31)!important; }
+.akser-eyebrow,.akser-trust-line svg { color:#85CED1!important; }
+.akser-eyebrow span { background:#85CED1!important;box-shadow:0 0 0 5px rgba(133,206,209,.2)!important; }
+.akser-hero h1 em { color:#85CED1!important; }
+.akser-primary-btn,.nav-cta,button.bg-burgundy-600,button.bg-burgundy-700,#view-bio button.bg-burgundy-700 { background:#8B1E3F!important;color:#fff!important;border:1px solid #B45D76!important; }
+.akser-primary-btn:hover,.nav-cta:hover,button.bg-burgundy-600:hover,button.bg-burgundy-700:hover { background:#65142E!important; }
+.akser-outline-btn { border:2px solid #85CED1!important;color:#fff!important;background:rgba(133,206,209,.14)!important; }
+.akser-category-card,html[data-aft-theme="dark"] .akser-category-card { background:linear-gradient(145deg,#3A1B27,#2E1821)!important;border:1px solid #805064!important;color:#FFF7F9!important;box-shadow:0 10px 25px rgba(0,0,0,.25)!important; }
+.akser-category-card:hover { background:#482230!important;border-color:#85CED1!important;transform:translateY(-3px); }
+.akser-category-card strong { color:#FFF7F9!important; }
+.akser-category-card small { color:#E2CDD4!important; }
+.akser-category-card:nth-child(odd) .akser-category-icon { background:#85CED1!important;color:#173335!important; }
+.akser-category-card:nth-child(even) .akser-category-icon { background:#8B1E3F!important;color:#fff!important; }
+.akser-category-icon svg { stroke:currentColor!important;color:inherit!important;filter:none!important; }
+/* Option panels stay dark burgundy; Aqua marks active and focused choices. */
+.bio-filter-panel,#view-pro .mt-8,#view-young .mt-8,#view-rent .mt-8,
+#view-pro .rounded-2xl.bg-white,#view-young .rounded-2xl.bg-white,#view-rent .rounded-2xl.bg-white,
+#view-pro .rounded-2xl.bg-stonecanvas,#view-young .rounded-2xl.bg-stonecanvas,#view-rent .rounded-2xl.bg-stonecanvas,
+#view-academy .mt-8,#view-academy .rounded-2xl.bg-white,#view-academy .rounded-2xl.bg-stonecanvas {
+ background:linear-gradient(145deg,#511629,#351823 74%)!important;color:#FFF5F7!important;
+ border:1px solid #A24B64!important;border-radius:22px!important;box-shadow:0 12px 30px rgba(8,3,5,.32)!important;
+}
+#view-young .mt-8.p-4,#view-young .mt-8.p-5,#view-young .rounded-2xl.bg-stonecanvas,#view-young .rounded-2xl.bg-white { background:linear-gradient(145deg,#511629,#351823 74%)!important;border-color:#A24B64!important; }
+.bio-filter-panel label,#view-pro .mt-8 label,#view-young .mt-8 label,#view-rent .mt-8 label,#view-academy .mt-8 label { color:#D9F6F6!important;font-weight:800!important; }
+select,select option,input,textarea { background:#DDF6F6!important;color:#20292A!important;border:2px solid #85CED1!important;border-radius:13px!important; }
+select,input,textarea { box-shadow:0 3px 10px rgba(0,0,0,.18)!important; }
+select:focus,input:focus,textarea:focus { outline:3px solid rgba(133,206,209,.6)!important;border-color:#B5F0F1!important; }
+select option { padding:10px;background:#301923;color:#FFF5F7; }
+select option:checked { background:#85CED1!important;color:#192729!important; }
+.bio-filter-panel select,.bio-filter-panel input,#view-young .mt-8 select,#view-young .mt-8 input { background:#DDF6F6!important;color:#20292A!important;border-color:#85CED1!important; }
+#view-bio > div:first-child { background:linear-gradient(135deg,#401321,#6D1933 72%)!important; }
+#view-bio .bio-product-card { background:linear-gradient(145deg,#3B1C28,#2E1921)!important;border-color:#805064!important;color:#FFF7F9!important;box-shadow:0 10px 26px rgba(0,0,0,.25)!important; }
+#view-bio .bio-product-card h3 { color:#F8DDE5!important; }
+#view-bio .bio-product-card p { color:#E2CDD4!important; }
+#view-bio .bio-product-card strong { color:#9DE1E3!important; }
+#view-bio .bio-product-card .bio-chip { background:#85CED1!important;color:#183536!important;border-radius:999px!important; }
+#view-bio .vron-impact { border-color:#589DA0!important;background:linear-gradient(135deg,#15383B,#281922 82%)!important;color:#FFF5F7!important; }
+#view-bio .vron-impact h2,#view-bio .vron-impact-panel h3 { color:#9DE1E3!important; }
+#view-bio .vron-impact p { color:#F3E8EB!important; }
+.vron-impact-tabs button { background:#3B1B27!important;color:#FFF5F7!important;border:1px solid #7C4A59!important; }
+.vron-impact-tabs button[aria-selected="true"] { background:#85CED1!important;color:#172D2E!important;border-color:#B9F0F1!important; }
+.vron-impact-tabs button:hover { background:#5B2034!important;border-color:#85CED1!important; }
+.vron-impact-panel { background:#321B24!important;border-color:#589DA0!important; }
+.vron-impact-kicker { color:#9DE1E3!important; }
+.vron-impact-note { color:#D2BFC6!important; }
+.vron-logo-crop { width:clamp(125px,14vw,170px)!important;height:auto!important;aspect-ratio:1927/816;display:block;flex:none;position:relative;overflow:visible;border-radius:0;background:transparent!important;border:0!important;box-shadow:none!important; }
+.vron-logo-crop img { display:block;position:static!important;width:100%!important;height:100%!important;max-width:none!important;transform:none!important;object-fit:contain!important;object-position:center!important; }
+.vron-footer-logo { width:140px!important;height:auto!important;aspect-ratio:1927/816;display:block;position:relative;overflow:visible;border-radius:10px;background:#85CED1!important; }
+.vron-footer-logo img { display:block;position:static!important;width:100%!important;height:100%!important;object-fit:contain!important;transform:none!important; }
+@media(max-width:600px) { .vron-logo-crop { width:116px!important; } .vron-footer-logo { width:118px!important; } }
+::selection { background:#85CED1!important;color:#192123!important; }
+</style>
+
+<style id="vron-three-gold-tones">
+:root {
+  --gilded-brown:#603E1E;
+  --gilded-pale:#F1D9A8;
+  --gilded-glow:#FFC34D;
+  --gilded-deep:#24170E;
+  --gilded-surface:#352315;
+  --gilded-border:#8A6236;
+}
+html,html[data-aft-theme="dark"] { color-scheme:dark!important; background:var(--gilded-deep)!important; }
+html body { background:linear-gradient(145deg,#24170E 0%,#3A2414 52%,#24170E 100%)!important; color:var(--gilded-pale)!important; }
+html[data-aft-theme="dark"] body * { color:var(--gilded-pale)!important; }
+:root {
+ --akser-burgundy:var(--gilded-brown); --akser-burgundy-dark:#43290F;
+ --akser-burgundy-deep:var(--gilded-deep); --akser-burgundy-border:var(--gilded-border);
+ --akser-navy:var(--gilded-deep); --akser-beige:var(--gilded-glow);
+ --aft-bg:var(--gilded-deep); --aft-surface:var(--gilded-surface);
+ --aft-card:var(--gilded-surface); --aft-line:var(--gilded-border);
+ --aft-text:var(--gilded-pale); --aft-muted:var(--gilded-pale);
+ --canvas:var(--gilded-deep); --surface:var(--gilded-surface);
+ --line:var(--gilded-border); --muted:var(--gilded-pale);
+}
+.bg-stonecanvas,html[data-aft-theme="dark"] .bg-stonecanvas { background:#2C1B0F!important; }
+.bg-stonesurface,.bg-white,html[data-aft-theme="dark"] .bg-white,html[data-aft-theme="dark"] .bg-stonesurface { background:#352315!important; }
+.border-stoneborder { border-color:#8A6236!important; }
+header,header .bg-stonesurface,#mobile-drawer { background:rgba(36,23,14,.97)!important;border-color:#8A6236!important; }
+footer { background:linear-gradient(120deg,#24170E,#603E1E)!important;border-color:#FFC34D!important; }
+.akser-hero { background:linear-gradient(120deg,#24170E 0%,#603E1E 55%,#352315 100%)!important; }
+.akser-hero-photo { opacity:.34!important; }
+.akser-hero-shade { background:linear-gradient(90deg,rgba(36,23,14,.96),rgba(65,42,20,.78) 52%,rgba(36,23,14,.3))!important; }
+.akser-hero-watermark { color:rgba(255,195,77,.48)!important;text-shadow:0 0 8px rgba(255,195,77,.9),0 0 28px rgba(255,195,77,.68),0 0 66px rgba(255,195,77,.42)!important;filter:drop-shadow(0 0 18px rgba(255,195,77,.55));mix-blend-mode:screen; }
+.akser-eyebrow span { background:var(--gilded-glow)!important;box-shadow:0 0 0 5px rgba(255,195,77,.18),0 0 18px rgba(255,195,77,.72)!important; }
+.akser-hero h1 em,.akser-trust-line svg { color:var(--gilded-glow)!important; }
+.akser-primary-btn,.nav-cta,button.bg-burgundy-600,button.bg-burgundy-700 { background:var(--gilded-brown)!important;border:1px solid var(--gilded-glow)!important;box-shadow:0 7px 24px rgba(255,195,77,.18)!important; }
+.akser-primary-btn:hover,.nav-cta:hover,button.bg-burgundy-600:hover,button.bg-burgundy-700:hover { background:#43290F!important; }
+.akser-outline-btn { border:1px solid var(--gilded-glow)!important;background:rgba(96,62,30,.35)!important; }
+.akser-category-card,html[data-aft-theme="dark"] .akser-category-card { background:linear-gradient(145deg,#603E1E,#352315)!important;border:1px solid #A77B43!important;box-shadow:0 10px 28px rgba(0,0,0,.27)!important; }
+.akser-category-card:hover { background:#704C27!important;border-color:var(--gilded-glow)!important;box-shadow:0 0 22px rgba(255,195,77,.25)!important; }
+.akser-category-card:nth-child(odd) .akser-category-icon { background:#FFC34D!important; }
+.akser-category-card:nth-child(even) .akser-category-icon { background:#F1D9A8!important; }
+.bio-filter-panel,#view-pro .mt-8,#view-young .mt-8,#view-rent .mt-8,
+#view-pro .rounded-2xl.bg-white,#view-young .rounded-2xl.bg-white,#view-rent .rounded-2xl.bg-white,
+#view-pro .rounded-2xl.bg-stonecanvas,#view-young .rounded-2xl.bg-stonecanvas,#view-rent .rounded-2xl.bg-stonecanvas,
+#view-academy .mt-8,#view-academy .rounded-2xl.bg-white,#view-academy .rounded-2xl.bg-stonecanvas {
+ background:linear-gradient(135deg,#603E1E,#352315 78%)!important;color:var(--gilded-pale)!important;
+ border:1px solid #A77B43!important;border-radius:20px!important;box-shadow:0 14px 32px rgba(0,0,0,.3)!important;
+}
+#view-young .mt-8.p-4,#view-young .mt-8.p-5,#view-young .rounded-2xl.bg-stonecanvas,#view-young .rounded-2xl.bg-white { background:linear-gradient(135deg,#603E1E,#352315 78%)!important;border-color:#A77B43!important; }
+.bio-filter-panel label,#view-pro .mt-8 label,#view-young .mt-8 label,#view-rent .mt-8 label,#view-academy .mt-8 label { font-weight:800!important;letter-spacing:.04em; }
+select,select option,input,textarea { background:#352315!important;color:var(--gilded-pale)!important;border:1px solid #FFC34D!important;border-radius:12px!important; }
+select,input,textarea { box-shadow:inset 0 1px 2px rgba(0,0,0,.25),0 3px 12px rgba(0,0,0,.15)!important; }
+select:focus,input:focus,textarea:focus { outline:3px solid rgba(255,195,77,.5)!important;border-color:#FFC34D!important; }
+select option { background:#352315!important;color:#F1D9A8!important; }
+select option:checked { background:#FFC34D!important;color:#352315!important; }
+.bio-filter-panel select,.bio-filter-panel input,#view-young .mt-8 select,#view-young .mt-8 input { background:#352315!important;color:#F1D9A8!important;border-color:#FFC34D!important; }
+#view-bio > div:first-child { background:linear-gradient(135deg,#24170E,#603E1E 72%)!important; }
+#view-bio .bio-product-card { background:linear-gradient(145deg,#603E1E,#352315)!important;border-color:#A77B43!important;box-shadow:0 12px 28px rgba(0,0,0,.3)!important; }
+#view-bio .bio-product-card strong,#view-bio .bio-product-card .bio-chip { color:var(--gilded-glow)!important; }
+#view-bio .bio-product-card .bio-chip { background:#603E1E!important;border:1px solid #FFC34D!important; }
+#view-bio .vron-impact { background:linear-gradient(135deg,#352315,#24170E 80%)!important;border-color:#A77B43!important; }
+#view-bio .vron-impact h2,#view-bio .vron-impact-panel h3 { color:#FFC34D!important; }
+.vron-impact-tabs button { background:#603E1E!important;border-color:#A77B43!important; }
+.vron-impact-tabs button[aria-selected="true"] { background:#FFC34D!important;border-color:#FFC34D!important; }
+.vron-impact-tabs button:hover { background:#704C27!important;border-color:#FFC34D!important; }
+.vron-impact-panel { background:#352315!important;border-color:#8A6236!important; }
+.vron-impact-kicker { color:#FFC34D!important; }
+.vron-logo-crop,.vron-footer-logo { background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important; }
+.vron-logo-crop img,.vron-footer-logo img { filter:brightness(0) saturate(100%) invert(82%) sepia(54%) saturate(941%) hue-rotate(344deg) brightness(104%) contrast(103%) drop-shadow(0 0 5px rgba(255,195,77,.3)); }
+::selection { background:#FFC34D!important;color:#352315!important; }
+</style>
+<style id="vron-gold-icons-eye-detail">
+:root { --icon-deep-brown:#3F2917; --icon-gold:#FFC34D; --icon-gold-soft:#F1D9A8; }
+/* Give every small illustrated icon a dark brown tile and a clear glowing-gold mark. */
+.akser-category-icon,
+#view-home span.w-12.h-12.rounded-2xl,
+#view-home .text-2xl.mb-2 {
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  color:var(--icon-gold)!important;background:var(--icon-deep-brown)!important;
+  border:1px solid var(--icon-gold)!important;box-shadow:0 0 14px rgba(255,195,77,.12)!important;
+}
+.akser-category-icon { border-radius:16px!important; }
+.akser-category-icon svg,#view-home span.w-12.h-12.rounded-2xl svg { stroke:var(--icon-gold)!important;color:var(--icon-gold)!important;fill:none!important; }
+.akser-category-icon [data-lucide],#view-home span.w-12.h-12.rounded-2xl [data-lucide] { color:var(--icon-gold)!important; }
+.vron-gold-icon { display:inline-block;filter:grayscale(1) sepia(1) saturate(7) hue-rotate(350deg) brightness(1.08); }
+.akser-category-card:hover .akser-category-icon,#view-home button:hover span.w-12.h-12.rounded-2xl { background:#513419!important;box-shadow:0 0 20px rgba(255,195,77,.32)!important; }
+/* Recolor by brightness, preserving the eye's pupils, lashes, and compass lines. */
+.vron-logo-crop img,.vron-footer-logo img { filter:url(#vron-gold-logo-detail) drop-shadow(0 0 6px rgba(255,195,77,.46))!important; }
+</style>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden" focusable="false">
+  <filter id="vron-gold-logo-detail" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values="0" result="mono" />
+    <feComponentTransfer in="mono">
+      <feFuncR type="table" tableValues="0.78 0.91 1" />
+      <feFuncG type="table" tableValues="0.57 0.78 0.765" />
+      <feFuncB type="table" tableValues="0.36 0.48 0.302" />
+    </feComponentTransfer>
+  </filter>
+</svg>
+
+<style id="vron-icon-and-wordmark-contrast">
+/* Dark-brown icon tiles; gold strokes remain crisp against the fill. */
+.akser-category-icon,
+#view-home span.w-12.h-12.rounded-2xl,
+#view-home .text-2xl.mb-2,
+.vron-impact-tabs .vron-gold-icon {
+  background:#3F2917!important;color:#FFC34D!important;border:1px solid #FFC34D!important;
+  box-shadow:0 0 13px rgba(255,195,77,.22)!important;
+}
+.akser-category-icon svg,#view-home span.w-12.h-12.rounded-2xl svg {
+  color:#FFC34D!important;stroke:#FFC34D!important;fill:none!important;
+}
+#view-home .vron-gold-icon { display:inline-block;filter:grayscale(1) sepia(1) saturate(7) hue-rotate(350deg) brightness(1.08); }
+.vron-impact-tabs .vron-gold-icon { display:inline-grid;place-items:center;width:2rem;height:2rem;margin-right:.45rem;border-radius:.65rem;filter:grayscale(1) sepia(1) saturate(7) hue-rotate(350deg) brightness(1.08);vertical-align:middle; }
+.vron-logo-crop img,.vron-footer-logo img { filter:url(#vron-gold-logo-detail) drop-shadow(0 0 8px rgba(255,195,77,.7))!important; }
+</style>
+
+<style id="vron-final-icon-and-blue-cleanup">
+/* Keep the palette consistent even where older dark-mode selectors were more specific. */
+html[data-aft-theme="dark"] {
+  --aft-bg:#24170E!important; --aft-surface:#352315!important; --aft-card:#352315!important;
+  --aft-line:#8A6236!important; --aft-text:#F1D9A8!important; --aft-muted:#F1D9A8!important;
+  --akser-navy:#352315!important; --akser-burgundy:#603E1E!important;
+  --akser-burgundy-dark:#43290F!important; --akser-burgundy-deep:#24170E!important;
+  --akser-burgundy-border:#FFC34D!important;
+}
+/* The page headers inherited a blue gradient from earlier styles; use brown and gold instead. */
+#view-home > div:first-child,#view-pro > div:first-child,#view-young > div:first-child,
+#view-academy > div:first-child,#view-rent > div:first-child,#view-bio > div:first-child,
+#view-dashboard > div:first-child {
+  background:linear-gradient(145deg,#603E1E 0%,#352315 78%)!important;
+  border-color:#8A6236!important;
+}
+.bg-navydeep,html[data-aft-theme="dark"] .bg-navydeep,
+button.bg-navydeep, .border-navymid { background-color:#352315!important;border-color:#8A6236!important; }
+/* Override the alternating gold tiles so every Lucide icon has the darker brown backing. */
+.akser-category-card:nth-child(odd) .akser-category-icon,
+html[data-aft-theme="dark"] .akser-category-card:nth-child(odd) .akser-category-icon,
+.akser-category-card:nth-child(even) .akser-category-icon,
+html[data-aft-theme="dark"] .akser-category-card:nth-child(even) .akser-category-icon {
+  background:#3F2917!important;color:#FFC34D!important;border:1px solid #FFC34D!important;
+}
+.akser-category-card:nth-child(odd) .akser-category-icon svg,
+.akser-category-card:nth-child(even) .akser-category-icon svg,
+html[data-aft-theme="dark"] .akser-category-card .akser-category-icon svg {
+  stroke:#FFC34D!important;color:#FFC34D!important;fill:none!important;opacity:1!important;
+}
+.akser-category-card .akser-category-icon i { color:#FFC34D!important; }
+</style>
+
+<style id="vron-screenshot-cleanup">
+/* Bring the home callout and all form controls back to the brown/gold palette. */
+#view-home .rounded-3xl.bg-navydeep.text-stonesurface {
+  background:linear-gradient(120deg,#603E1E 0%,#43290F 54%,#603E1E 100%)!important;
+  border-color:#FFC34D!important;box-shadow:0 16px 40px rgba(0,0,0,.32)!important;
+}
+#view-home .rounded-3xl.bg-navydeep.text-stonesurface button.bg-burgundy-600,
+#view-home .rounded-3xl.bg-navydeep.text-stonesurface button {
+  background:linear-gradient(135deg,#FFC34D,#D99A35)!important;color:#352315!important;
+  border:1px solid #FFE1A0!important;box-shadow:0 8px 24px rgba(255,195,77,.22)!important;
+}
+#view-home .rounded-3xl.bg-navydeep.text-stonesurface button:hover { background:#F1D9A8!important;color:#352315!important; }
+/* Selects and search fields on Young and Organike had older blue overrides. */
+#view-young .mt-8.p-4 select,#view-young .mt-8.p-4 input,
+#view-young .mt-8.p-5 select,#view-young .mt-8.p-5 input,
+#view-young .mt-8.rounded-2xl select,#view-young .mt-8.rounded-2xl input,
+#view-bio .bio-filter-panel select,#view-bio .bio-filter-panel input {
+  background:#352315!important;color:#F1D9A8!important;border:1px solid #FFC34D!important;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.28)!important;
+}
+#view-young select option,#view-bio .bio-filter-panel select option { background:#352315!important;color:#F1D9A8!important; }
+#view-young input::placeholder,#view-bio .bio-filter-panel input::placeholder { color:#D7B978!important;opacity:1!important; }
+#view-bio .bio-filter-panel {
+  background:linear-gradient(135deg,#603E1E,#352315 78%)!important;border-color:#A77B43!important;
+}
+#view-bio #bio-empty + .mt-8 {
+  display:block;width:100%;max-width:100%;box-sizing:border-box;overflow:hidden;
+  padding:clamp(1.25rem,3vw,2rem)!important;border:1px solid #A77B43!important;
+  border-radius:22px!important;background:linear-gradient(135deg,#603E1E,#352315 78%)!important;
+}
+#view-bio #bio-empty + .mt-8 h3 { color:#FFC34D!important;margin:0; }
+#view-bio #bio-empty + .mt-8 p {
+  max-width:76ch;margin-top:.55rem;line-height:1.7;white-space:normal!important;
+  overflow-wrap:anywhere;word-break:normal;color:#F1D9A8!important;
+}
+#view-bio #bio-empty + .mt-8 button {
+  display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;
+  background:#603E1E!important;color:#FFC34D!important;border:1px solid #FFC34D!important;
+}
+#view-bio .max-w-7xl { width:100%;max-width:1280px;box-sizing:border-box;margin-left:auto;margin-right:auto; }
+html,body { max-width:100%;overflow-x:clip; }
+</style>
+
+<style id="vron-responsive-all-screens">
+*,*::before,*::after { box-sizing:border-box; }
+html { width:100%;max-width:100%;scroll-padding-top:5rem;-webkit-text-size-adjust:100%; }
+body { width:100%;min-width:320px;max-width:100%;overflow-x:clip; }
+main,.page-view { width:100%;min-width:0;max-width:100%; }
+.page-view > *, .page-view [class*="grid"], .page-view [class*="flex"] { min-width:0; }
+img,video,svg { max-width:100%; }
+button,select,input,textarea { max-width:100%; }
+p,h1,h2,h3,h4,small,strong,span { overflow-wrap:break-word; }
+.max-w-7xl { width:100%;max-width:1280px;margin-left:auto;margin-right:auto; }
+/* Keep a compact menu at tablet widths before the desktop links become crowded. */
+@media (min-width:768px) and (max-width:1279px) {
+  header nav { display:none!important; }
+  header button[onclick="toggleMobileDrawer()"] { display:inline-flex!important; }
+  #mobile-drawer:not(.hidden) { display:block!important; }
+  header .nav-cta { padding:.65rem .8rem!important; }
+  header .nav-cta span { font-size:11px!important; }
+}
+@media (min-width:1280px) {
+  header nav { display:flex!important; }
+  header button[onclick="toggleMobileDrawer()"] { display:none!important; }
+}
+@media (max-width:767px) {
+  header .max-w-7xl { padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right)); }
+  header .nav-cta { display:inline-flex!important;width:42px;height:42px;padding:0!important;justify-content:center; }
+  header .nav-cta span { display:none!important; }
+  header button[onclick="toggleMobileDrawer()"] { display:inline-flex!important;min-width:42px;min-height:42px;align-items:center;justify-content:center; }
+  #mobile-drawer:not(.hidden) { display:block!important; }
+  .akser-brand { min-width:0!important; }
+  .vron-logo-crop { width:clamp(104px,34vw,138px)!important; }
+  .akser-hero,.akser-hero-inner { min-height:clamp(480px,78svh,620px); }
+  .akser-hero-inner { padding:clamp(56px,11svh,88px) 20px 100px!important; }
+  .akser-hero-copy { min-width:0;width:100%; }
+  .akser-hero h1 { font-size:clamp(2.3rem,11vw,3.7rem)!important;line-height:1.04!important; }
+  .akser-hero-watermark { right:2%;top:12%;font-size:clamp(230px,62vw,380px)!important; }
+  .akser-category-wrap { margin-top:-48px!important;padding-left:14px!important;padding-right:14px!important; }
+  .akser-category-grid { grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important; }
+  .akser-category-card { min-height:128px!important;padding:14px 10px!important; }
+  .akser-category-card:last-child { grid-column:1/-1; }
+  .akser-category-card small { line-height:1.35; }
+  #view-pro .mt-8.grid,#view-young .mt-8.grid,#view-rent .mt-8.grid,
+  #view-bio .bio-filter-panel { grid-template-columns:minmax(0,1fr)!important; }
+  #view-pro .mt-8,#view-young .mt-8,#view-rent .mt-8,#view-bio .bio-filter-panel { gap:12px!important;padding:16px!important; }
+  #view-pro h1,#view-young h1,#view-academy h1,#view-rent h1,#view-bio h1,#view-dashboard h1 { font-size:clamp(1.9rem,8vw,2.8rem)!important;line-height:1.12!important; }
+  #view-home h2,#view-pro h2,#view-young h2,#view-academy h2,#view-rent h2,#view-bio h2,#view-dashboard h2 { overflow-wrap:anywhere; }
+  #view-home .rounded-3xl.bg-navydeep.text-stonesurface { padding:22px!important; }
+  #view-home .rounded-3xl.bg-navydeep.text-stonesurface h2 { font-size:clamp(1.55rem,7vw,2.4rem)!important; }
+  #view-home .rounded-3xl.bg-navydeep.text-stonesurface button { width:100%;white-space:normal; }
+  #view-bio #bio-empty + .mt-8 { padding:18px!important; }
+  #view-bio #bio-empty + .mt-8 p { max-width:100%;font-size:.95rem; }
+  #view-bio #bio-empty + .mt-8 button { width:100%; }
+  #view-bio .bio-product-card { min-width:0; }
+  #view-bio .bio-product-card > div.flex.items-center.justify-between { flex-wrap:wrap;gap:8px; }
+  .vron-impact-layout { grid-template-columns:minmax(0,1fr)!important; }
+  .vron-impact-tabs { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
+  .vron-impact-tabs button { min-width:0;white-space:normal;overflow-wrap:anywhere; }
+  #action-modal { padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))!important; }
+  #action-modal > div { max-height:calc(100svh - 24px);overflow-y:auto;overscroll-behavior:contain; }
+  .max-w-7xl { padding-left:16px!important;padding-right:16px!important; }
+  footer > div { text-align:center; }
+}
+@media (max-width:420px) {
+  .akser-category-grid { grid-template-columns:1fr!important; }
+  .akser-category-card:last-child { grid-column:auto; }
+  .akser-category-card { min-height:110px!important; }
+  .vron-impact-tabs { grid-template-columns:1fr!important; }
+  .vron-impact-tabs button { display:flex;align-items:center;gap:8px; }
+  .bio-product-card { padding:14px!important; }
+  #view-home .rounded-3xl.bg-navydeep.text-stonesurface { border-radius:20px!important; }
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .akser-category-grid { grid-template-columns:repeat(3,minmax(0,1fr))!important; }
+  #view-pro .mt-8.grid,#view-young .mt-8.grid,#view-rent .mt-8.grid { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
+}
+@media (min-width:1024px) and (max-width:1279px) {
+  .akser-category-grid { grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px!important; }
+  .akser-category-card { padding:18px 12px!important; }
+  #view-pro .mt-8.grid,#view-young .mt-8.grid,#view-rent .mt-8.grid { grid-template-columns:repeat(3,minmax(0,1fr))!important; }
+}
+@media (min-width:1280px) {
+  .max-w-7xl { max-width:1280px; }
+  .akser-category-grid { grid-template-columns:repeat(5,minmax(0,1fr)); }
+}
+@media (min-width:1600px) {
+  .max-w-7xl { max-width:1400px; }
+  .akser-category-wrap { max-width:1400px; }
+}
+@media (max-height:520px) and (orientation:landscape) {
+  .akser-hero,.akser-hero-inner { min-height:440px!important; }
+  .akser-hero-inner { padding-top:48px!important;padding-bottom:70px!important; }
+  .akser-hero-watermark { font-size:clamp(220px,40vw,360px)!important; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto!important; }
+  *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important; }
+}
 </style>
 
 </body>
